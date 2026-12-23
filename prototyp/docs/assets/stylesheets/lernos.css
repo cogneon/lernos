@@ -251,7 +251,7 @@ body:has(.lo-page) .md-main { display: none; }
 
 /* Suri Chat-Launcher */
 .lo-suri { position: fixed; right: 1.25rem; bottom: 1.25rem; z-index: 40; display: flex; flex-direction: column; align-items: flex-end; gap: .6rem; }
-.lo-suri__launcher { width: 62px; height: 62px; border-radius: 50%; border: 2px solid #fff; background: #ff6600; padding: 0; overflow: hidden; cursor: pointer; box-shadow: 0 8px 26px rgba(0,0,0,.28); transition: transform .15s ease; }
+.lo-suri__launcher { width: 62px; height: 62px; border-radius: 50%; border: 1px solid rgba(0,0,0,.12); background: #fff; padding: 0; overflow: hidden; cursor: pointer; box-shadow: 0 8px 26px rgba(0,0,0,.22); transition: transform .15s ease; }
 .lo-suri__launcher:hover { transform: scale(1.06); }
 .lo-suri__launcher img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .lo-suri__panel { width: min(300px, calc(100vw - 2.5rem)); padding: 1rem; border-radius: 16px; background: var(--lo-card); color: var(--lo-ink); border: 1px solid var(--lo-line); box-shadow: 0 16px 40px rgba(0,0,0,.22); }
