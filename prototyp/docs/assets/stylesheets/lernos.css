@@ -262,7 +262,7 @@ body:has(.lo-page) .md-main { display: none; }
 .lo-suri__error { margin: .6rem 0 0; font-size: .7rem; color: #b42318; }
 
 /* n8n Chat im lernOS-Look */
-.chat-window-toggle { background-image: url("../images/lernos-suri.png") !important; background-size: cover !important; background-color: transparent !important; background-position: center !important; border-radius: 50% !important; width: 60px !important; height: 60px !important; box-shadow: 0 8px 26px rgba(0,0,0,.28); }
+.chat-window-toggle { background-image: url("../images/lernos-suri.png") !important; background-size: cover !important; background-color: #fff !important; background-position: center !important; border-radius: 50% !important; width: 60px !important; height: 60px !important; box-shadow: 0 8px 26px rgba(0,0,0,.28); }
 .chat-window-toggle svg { display: none !important; }
 .chat-header { background-color: #ff6600 !important; color: #fff !important; }
 .chat-header h1, .chat-header p { color: #fff !important; }
