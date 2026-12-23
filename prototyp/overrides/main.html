@@ -1,0 +1,46 @@
+{#- Basis aller Seiten des lernOS-Prototyps. -#}
+{% extends "base.html" %}
+{% block fonts %}{% endblock %}
+{% block extrahead %}
+  {% if config.extra.mastodon %}<link rel="me" href="{{ config.extra.mastodon }}">{% endif %}
+  <meta property="og:site_name" content="lernOS">
+  <meta property="og:type" content="{{ 'article' if page.url is startingwith('blog/') else 'website' }}">
+  <meta property="og:title" content="{{ page.title | d(config.site_name, true) | striptags }}">
+  <meta property="og:description" content="{{ config.site_description }}">
+  <meta property="og:url" content="{{ config.site_url }}{{ page.url }}">
+  <meta property="og:locale" content="de_DE">
+{% endblock %}
+{% block announce -%}
+{%- set ns = namespace(aktiv=none) -%}
+{%- for a in config.extra.ankuendigungen | d([]) -%}
+  {%- if a.aktiv and ns.aktiv is none -%}{%- set ns.aktiv = a -%}{%- endif -%}
+{%- endfor -%}
+{%- if ns.aktiv -%}
+<p class="lo-meldung">
+  {% if ns.aktiv.link %}<a href="{{ ns.aktiv.link if '://' in ns.aktiv.link else ns.aktiv.link | url }}"><strong>{{ ns.aktiv.titel }}</strong> {{ ns.aktiv.text }}</a>
+  {% else %}<strong>{{ ns.aktiv.titel }}</strong> {{ ns.aktiv.text }}{% endif %}
+</p>
+{%- endif -%}
+{%- endblock %}
+{% block analytics %}
+{% set matomo = config.extra.matomo %}
+{% if matomo %}
+<script>
+  (function () {
+    var hosts = {{ matomo.hosts | tojson }};
+    if (hosts.indexOf(location.hostname) === -1) return;
+    var _paq = window._paq = window._paq || [];
+    _paq.push(["disableCookies"]);
+    _paq.push(["trackPageView"]);
+    _paq.push(["enableLinkTracking"]);
+    var u = {{ matomo.url | tojson }};
+    _paq.push(["setTrackerUrl", u + "matomo.php"]);
+    _paq.push(["setSiteId", {{ matomo.site_id | tojson }}]);
+    var g = document.createElement("script");
+    g.async = true;
+    g.src = u + "matomo.js";
+    document.head.appendChild(g);
+  })();
+</script>
+{% endif %}
+{% endblock %}

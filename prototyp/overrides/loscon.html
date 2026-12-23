@@ -1,0 +1,75 @@
+{#- Landing Page der aktuellen lernOS Convention. -#}
+{% extends "main.html" %}
+{% block tabs %}{% endblock %}
+{% block site_nav %}{% endblock %}
+{% block container %}{% endblock %}
+{% block hero %}
+{% set m = page.meta %}
+<div class="lo-page lo-loscon">
+  <section class="lo-loscon-hero">
+    <div class="lo-loscon-hero__glow" aria-hidden="true"></div>
+    <div class="lo-wrap lo-loscon-hero__inner">
+      <p class="lo-loscon-hashtag">{{ m.hashtag }} · lernOS Convention</p>
+      <h1 class="lo-loscon-title">{{ m.title }}</h1>
+      <p class="lo-loscon-claim">{{ m.claim }}</p>
+      <p class="lo-lead lo-loscon-lead">{{ m.beschreibung }}</p>
+      <p class="lo-loscon-meta"><strong>{{ m.datum_text }}</strong><span>·</span>{{ m.ort }}</p>
+      <p class="lo-actions">
+        <a class="lo-button" href="{{ m.anmeldung_url if '://' in m.anmeldung_url else m.anmeldung_url | url }}">{{ m.anmeldung_text }}</a>
+        <a class="lo-button lo-button--hell" href="{{ m.kalender_url | url }}">Termin in den Kalender</a>
+      </p>
+      <div class="lo-countdown" data-countdown="{{ m.beginn }}" aria-label="Countdown bis zum Beginn der Convention">
+        <div><strong id="lo-cd-days">–</strong><span>Tage</span></div>
+        <div><strong id="lo-cd-hours">–</strong><span>Stunden</span></div>
+        <div><strong id="lo-cd-min">–</strong><span>Minuten</span></div>
+        <div><strong id="lo-cd-sec">–</strong><span>Sekunden</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="lo-section">
+    <div class="lo-wrap">
+      <p class="lo-marke">Das erwartet dich</p>
+      <h2 class="lo-h2">Zwei Tage, die dein Lernen verändern.</h2>
+      <div class="lo-cards">
+        <div class="lo-card"><span class="lo-card__icon">01</span><span class="lo-card__title">Impulse & Sessions</span><span class="lo-card__text">Keynotes, Lightning Talks, Workshops und Open-Space-Sessions – von der Community für die Community.</span></div>
+        <div class="lo-card"><span class="lo-card__icon">02</span><span class="lo-card__title">Begegnung & Austausch</span><span class="lo-card__text">Menschen treffen, Erfahrungen teilen, neue Learning Circles und Kooperationen anstoßen.</span></div>
+        <div class="lo-card"><span class="lo-card__icon">03</span><span class="lo-card__title">Perfectly Hybrid</span><span class="lo-card__text">Auf der Kaiserburg in Nürnberg, in Satelliten-Lokationen oder online – du entscheidest, wie du dabei bist.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="lo-section lo-section--soft lo-loscon-thema">
+    <div class="lo-wrap lo-zwei">
+      <div class="lo-stack">
+        <p class="lo-marke">Jahresthema 2027</p>
+        <h2 class="lo-h2">{{ m.thema }}</h2>
+        <p class="lo-lead lo-muted">Wir fragen, wie KI unser Lernen, Arbeiten und Zusammenarbeiten verändert – und welche Haltung, Fähigkeiten und Räume es braucht, damit alle davon profitieren.</p>
+        <p><a class="lo-link" href="{{ 'events/loscon27/' | url }}">Zum Kalendereintrag und zur Anmeldung</a></p>
+      </div>
+      <div class="lo-terminal">
+        <h3 class="lo-h3">Wichtige Termine</h3>
+        <ol class="lo-timeline">
+          {% for t in m.wichtige_termine %}
+          <li><span class="lo-timeline__datum">{{ t.datum }}</span><span class="lo-timeline__titel">{{ t.titel }}</span></li>
+          {% endfor %}
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="lo-section lo-loscon-cta">
+    <div class="lo-wrap lo-callout">
+      <div>
+        <p class="lo-marke">Dabei sein</p>
+        <h2 class="lo-h2">Sichere dir deinen Platz bei der loscon27.</h2>
+        <p class="lo-lead lo-muted">Früh Entschlossene sichern sich den Early-Bird-Preis. Trag dich ein und erzähl es weiter – je mehr Menschen, desto besser die Convention.</p>
+      </div>
+      <p class="lo-actions">
+        <a class="lo-button" href="{{ m.anmeldung_url if '://' in m.anmeldung_url else m.anmeldung_url | url }}">{{ m.anmeldung_text }}</a>
+        <a class="lo-link" href="{{ 'loscon/archiv/' | url }}">Rückblick auf alte loscons</a>
+      </p>
+    </div>
+  </section>
+</div>
+{% endblock %}

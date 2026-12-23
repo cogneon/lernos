@@ -1,0 +1,83 @@
+{#- Terminübersicht /events/ und Kategorieseiten /events/kategorie/<slug>/. -#}
+{% extends "main.html" %}
+{% block tabs %}{% endblock %}
+{% block site_nav %}{% endblock %}
+{% block container %}{% endblock %}
+{% block hero %}
+{% import "partials/termine-daten.html" as daten %}
+{% set m = page.meta %}
+{% set kategorie = m.kommend is defined %}
+{% set kommend = m.kommend if kategorie else daten.termine.kommend %}
+{% set archiv = m.vergangen if kategorie else daten.termine.archiv %}
+<div class="lo-page lo-events">
+  <section class="lo-section lo-section--soft lo-events__kopf">
+    <div class="lo-wrap">
+      {% if kategorie %}
+      <nav class="lo-pfad" aria-label="Brotkrumen"><a href="{{ 'events/' | url }}">Events</a> <span aria-hidden="true">/</span> <span>{{ m.title }}</span></nav>
+      {% else %}<p class="lo-marke">Community</p>{% endif %}
+      <h1 class="lo-h1">{{ m.title if kategorie else 'lernOS Events' }}</h1>
+      <p class="lo-lead lo-muted">{{ m.einleitung if m.einleitung else 'Alle Termine im Bereich ' ~ m.title ~ ' auf einen Blick.' }}</p>
+      {% if not kategorie %}
+      <ul class="lo-tags lo-tags--links" aria-label="Kategorien">
+        {% for k in daten.termine.kategorien %}<li><a href="{{ k.url | url }}">{{ k.titel }}</a></li>{% endfor %}
+      </ul>
+      {% endif %}
+      <p class="lo-events__ics">
+        <a class="lo-button lo-button--klein" href="{{ 'events/lernos.ics' | url }}">Kalender abonnieren (.ics)</a>
+        <span class="lo-muted">Für Outlook, Apple Kalender und andere Kalender-Apps</span>
+      </p>
+    </div>
+  </section>
+
+  <section class="lo-section">
+    <div class="lo-wrap">
+      <h2 class="lo-h2 lo-h2--klein">Kommende Termine</h2>
+      {% if kommend %}
+      <div class="lo-termine">
+        {% for t in kommend %}
+        <a class="lo-termin" href="{{ t.url if kategorie else t.url | url }}">
+          {% if t.bild %}
+          <span class="lo-termin__bild"><img src="{{ t.bild | url }}" alt="{{ t.bild_alt | d('') }}" loading="lazy"></span>
+          {% else %}
+          <span class="lo-termin__datum" aria-hidden="true"><strong>{{ t.tag }}</strong><span>{{ t.monat }}</span></span>
+          {% endif %}
+          <span class="lo-termin__text">
+            <span class="lo-termin__meta">{{ t.zeitraum }}{% if t.save_the_date %} <span class="lo-marke-inline">Save the Date</span>{% endif %}</span>
+            <span class="lo-termin__title">{{ t.titel }}</span>
+            {% if t.ort %}<span class="lo-termin__ort">{{ t.ort }}{% if t.hybrid %} · hybrid{% endif %}</span>{% endif %}
+            {% if t.auszug and not t.save_the_date %}<span class="lo-termin__desc">{{ t.auszug }}</span>{% endif %}
+          </span>
+        </a>
+        {% endfor %}
+      </div>
+      {% else %}
+      <p class="lo-lead lo-muted">Zurzeit sind keine Termine angekündigt.</p>
+      {% endif %}
+    </div>
+  </section>
+
+  {% if archiv %}
+  <section class="lo-section lo-section--soft">
+    <div class="lo-wrap">
+      <h2 class="lo-h2 lo-h2--klein">Vergangene Termine</h2>
+      {% if kategorie %}
+      <ul class="lo-liste">
+        {% for t in archiv %}<li><a href="{{ t.url }}"><span class="lo-liste__meta">{{ t.datum }}</span><span class="lo-liste__titel">{{ t.titel }}</span></a></li>{% endfor %}
+      </ul>
+      {% else %}
+      <div class="lo-archiv">
+        {% for j in archiv %}
+        <details{% if loop.first %} open{% endif %}>
+          <summary><strong>{{ j.jahr }}</strong> <span class="lo-muted">{{ j.termine | length }} Termine</span></summary>
+          <ul class="lo-liste">
+            {% for t in j.termine %}<li><a href="{{ t.url | url }}"><span class="lo-liste__meta">{{ t.datum }}</span><span class="lo-liste__titel">{{ t.titel }}</span></a></li>{% endfor %}
+          </ul>
+        </details>
+        {% endfor %}
+      </div>
+      {% endif %}
+    </div>
+  </section>
+  {% endif %}
+</div>
+{% endblock %}

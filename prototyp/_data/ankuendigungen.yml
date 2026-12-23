@@ -1,0 +1,5 @@
+# Aktive Ankündigungen. Die erste passende (aktiv: true) wird oben angezeigt.
+- titel: "lernOS Convention 2027"
+  text: "Save the Date: Die lernOS Convention 2027 findet am 15. und 16. Juni 2027 in Nürnberg und online statt."
+  link: "loscon/"
+  aktiv: true

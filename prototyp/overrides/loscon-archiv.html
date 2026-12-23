@@ -1,0 +1,35 @@
+{#- Übersicht aller vergangenen lernOS Conventions. -#}
+{% extends "main.html" %}
+{% block tabs %}{% endblock %}
+{% block site_nav %}{% endblock %}
+{% block container %}{% endblock %}
+{% block hero %}
+{% set jahre = config.extra.loscon_archiv | d([]) %}
+<div class="lo-page">
+  <section class="lo-section lo-section--soft">
+    <div class="lo-wrap">
+      <p class="lo-marke">lernOS Convention</p>
+      <h1 class="lo-h1">loscon Archiv</h1>
+      <p class="lo-lead lo-muted">Alle vergangenen lernOS Conventions – mit Thema, Landingpage und Link zur Dokumentation im Wiki.</p>
+      <p><a class="lo-link" href="{{ 'loscon/' | url }}">Zur aktuellen loscon</a></p>
+    </div>
+  </section>
+  <section class="lo-section">
+    <div class="lo-wrap">
+      <div class="lo-raster">
+        {% for j in jahre %}
+        <div class="lo-card lo-archiv-karte">
+          <span class="lo-card__icon">#loscon{{ "%02d"|format(j.jahr % 100) }}</span>
+          <span class="lo-card__title">{{ j.jahr }}</span>
+          <span class="lo-card__text">{{ j.thema }}</span>
+          <span class="lo-archiv-links">
+            {% if j.landing %}<a class="lo-link" href="{{ j.landing | url }}">Landingpage</a>{% endif %}
+            <a class="lo-link" href="{{ j.wiki }}">Doku im Wiki</a>
+          </span>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+</div>
+{% endblock %}

@@ -1,0 +1,60 @@
+{#- Leitfaden-Katalog: zwei Bereiche, Karten verlinken direkt auf die Leitfäden. -#}
+{% extends "main.html" %}
+{% block tabs %}{% endblock %}
+{% block site_nav %}{% endblock %}
+{% block container %}{% endblock %}
+{% block hero %}
+{% set guides = config.extra.leitfaeden | d([]) %}
+{% set bereiche = [
+  {"titel": "Neu und aktualisiert", "tag": "Neu"},
+  {"titel": "lernOS Core", "tag": "Core"},
+  {"titel": "lernOS Toolbox", "tag": "Toolbox"}
+] %}
+<div class="lo-page lo-katalog">
+  <section class="lo-section lo-section--soft">
+    <div class="lo-wrap">
+      <p class="lo-marke">lernOS Leitfäden</p>
+      <h1 class="lo-h1">Finde deinen Lernpfad.</h1>
+      <p class="lo-lead lo-muted">Kostenlose Leitfäden für selbstgesteuertes Lernen - allein, im Tandem oder im Learning Circle. Wähle einen Leitfaden, starte mit einer Kata und lerne in deinem Tempo.</p>
+    </div>
+  </section>
+
+  {% for bereich in bereiche %}
+  <section class="lo-section lo-rail">
+    <div class="lo-wrap">
+      <div class="lo-headline">
+        <h2 class="lo-h2 lo-h2--klein">{{ bereich.titel }}</h2>
+      </div>
+      <div class="lo-raster">
+        {% for g in guides %}
+          {% if bereich.tag in g.tags %}
+          <a class="lo-guide" href="{{ g.link }}"{% if '://' in g.link %} target="_blank" rel="noopener"{% endif %}>
+            <span class="lo-guide__cover">
+              <img src="{{ g.cover | url }}" alt="" loading="lazy">
+              {% if g.neu %}<span class="lo-badge lo-badge--neu">Neu</span>{% endif %}
+            </span>
+            <span class="lo-guide__body">
+              <span class="lo-guide__title">{{ g.titel }}</span>
+              <span class="lo-guide__desc">{{ g.beschreibung }}</span>
+              <span class="lo-guide__meta">{{ g.datum }} · {{ g.sprachen }} · {{ g.formate }}</span>
+              <span class="lo-status lo-status--{{ g.status }}">{{ g.status_text }}</span>
+            </span>
+          </a>
+          {% endif %}
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+  {% endfor %}
+
+  <section class="lo-section lo-section--dunkel">
+    <div class="lo-wrap lo-cta">
+      <div>
+        <h2 class="lo-h2">Du hast eine Idee für einen neuen Leitfaden?</h2>
+        <p class="lo-lead">Werde Teil der lernOS Community und entwickle deinen eigenen Lernpfad.</p>
+      </div>
+      <p class="lo-actions"><a class="lo-button lo-button--hell" href="{{ 'create-guide/' | url }}">Leitfaden erstellen</a></p>
+    </div>
+  </section>
+</div>
+{% endblock %}
