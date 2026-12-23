@@ -6,6 +6,7 @@
   var startBtn = document.getElementById("lo-suri-start");
   var cancelBtn = document.getElementById("lo-suri-cancel");
   var loaded = false, loading = false;
+  var CONSENT_KEY = "lo-suri-consent";
 
   function togglePanel(open) {
     panel.hidden = !open;
@@ -23,10 +24,11 @@
     }, 100);
   }
 
-  async function startChat() {
+  async function startChat(auto) {
     if (loaded) return;
     if (loading) return;
     loading = true;
+    if (!auto) sessionStorage.setItem(CONSENT_KEY, "1");
     startBtn.disabled = true;
     startBtn.textContent = "Suri startet …";
     try {
@@ -38,6 +40,7 @@
       mod.createChat({
         webhookUrl: "https://flow.cogneon.io/webhook/d1792728-0f5f-4bd1-9e2c-fb6e9cb55381/chat",
         mode: "window",
+        loadPreviousSession: true,
         defaultLanguage: "de",
         initialMessages: ["Hallo, wie kann ich dir helfen?"],
         style: {
@@ -65,6 +68,8 @@
       loading = false;
       startBtn.disabled = false;
       startBtn.textContent = "Chat starten";
+      launcher.hidden = false;
+      togglePanel(true);
       var msg = document.getElementById("lo-suri-error");
       if (!msg) {
         msg = document.createElement("p");
@@ -75,5 +80,10 @@
       msg.textContent = "Der Chat konnte nicht geladen werden. Bitte versuche es später erneut.";
     }
   }
-  startBtn.addEventListener("click", startChat);
+  startBtn.addEventListener("click", function () { startChat(false); });
+  if (sessionStorage.getItem(CONSENT_KEY) === "1") {
+    launcher.hidden = true;
+    togglePanel(false);
+    startChat(true);
+  }
 })();
