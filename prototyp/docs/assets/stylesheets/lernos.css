@@ -248,3 +248,25 @@ body:has(.lo-page) .md-main { display: none; }
 .lo-mastowall iframe { display: block; width: 100%; height: 640px; border: 0; }
 .lo-pill--dunkel { color: var(--lo-ink) !important; border-color: var(--lo-line); background: var(--lo-card); }
 .lo-pill--dunkel:hover { border-color: var(--lo-orange); }
+
+/* Suri Chat-Launcher */
+.lo-suri { position: fixed; right: 1.25rem; bottom: 1.25rem; z-index: 40; display: flex; flex-direction: column; align-items: flex-end; gap: .6rem; }
+.lo-suri__launcher { width: 62px; height: 62px; border-radius: 50%; border: 2px solid #fff; background: #ff6600; padding: 0; overflow: hidden; cursor: pointer; box-shadow: 0 8px 26px rgba(0,0,0,.28); transition: transform .15s ease; }
+.lo-suri__launcher:hover { transform: scale(1.06); }
+.lo-suri__launcher img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.lo-suri__panel { width: min(300px, calc(100vw - 2.5rem)); padding: 1rem; border-radius: 16px; background: var(--lo-card); color: var(--lo-ink); border: 1px solid var(--lo-line); box-shadow: 0 16px 40px rgba(0,0,0,.22); }
+.lo-suri__title { margin: 0 0 .35rem; font-weight: 800; font-size: .95rem; }
+.lo-suri__text { margin: 0 0 .75rem; font-size: .75rem; line-height: 1.5; color: var(--lo-muted); }
+.lo-suri__actions { display: flex; align-items: center; gap: .75rem; margin: 0; }
+.lo-suri__close { background: none; border: 0; color: var(--lo-muted); font-size: .72rem; cursor: pointer; padding: .2rem; text-decoration: underline; }
+.lo-suri__error { margin: .6rem 0 0; font-size: .7rem; color: #b42318; }
+
+/* n8n Chat im lernOS-Look */
+.chat-window-toggle { background-image: url("../images/lernos-suri.png") !important; background-size: cover !important; background-color: transparent !important; background-position: center !important; border-radius: 50% !important; width: 60px !important; height: 60px !important; box-shadow: 0 8px 26px rgba(0,0,0,.28); }
+.chat-window-toggle svg { display: none !important; }
+.chat-header { background-color: #ff6600 !important; color: #fff !important; }
+.chat-header h1, .chat-header p { color: #fff !important; }
+.chat-header h1 { font-size: 1.3rem !important; }
+.chat-message-from-bot .chat-message-markdown { background-color: #fff !important; }
+.chat-input-send-button { background-color: #ff6600 !important; color: #fff !important; }
+.chat-input-send-button svg path { fill: #fff !important; }

@@ -9,7 +9,7 @@ docs_dir = "docs"
 site_dir = "site"
 use_directory_urls = true
 extra_css = ["assets/stylesheets/lernos.css"]
-extra_javascript = ["assets/javascripts/hero.js", "assets/javascripts/kommentare.js", "assets/javascripts/loscon.js"]
+extra_javascript = ["assets/javascripts/hero.js", "assets/javascripts/kommentare.js", "assets/javascripts/loscon.js", "assets/javascripts/suri.js"]
 
 nav = [
   { "Startseite" = "index.md" },
