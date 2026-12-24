@@ -8,6 +8,10 @@ from bs4 import BeautifulSoup, NavigableString, Tag
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT.parent / "docs"
 OUT = ROOT / "slides"
+LOCAL_IMAGES = {
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/HNL_Wiki_Wiki_Bus.jpg/320px-HNL_Wiki_Wiki_Bus.jpg": "./images/hnl-wiki-wiki-bus.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Cycling_Amsterdam_03.jpg/320px-Cycling_Amsterdam_03.jpg": "./images/cycling-amsterdam.jpg",
+}
 
 def inline(node) -> str:
     if isinstance(node, NavigableString):
@@ -35,6 +39,7 @@ def inline(node) -> str:
         return "\n"
     if tag == "img":
         src = node.get("src") or node.get("data-src") or ""
+        src = LOCAL_IMAGES.get(src, src)
         width = node.get("width")
         if width:
             return f'<img src="{src}" width="{width}" alt="{node.get("alt", "")}">'
@@ -99,8 +104,10 @@ def convert(lang: str, title: str):
             slides[0] = '![lernOS](./images/lernOS-logo-white.svg)'
         if slides and "KEEP CALM" in slides[-1].upper():
             text = re.sub(r"^#\s*", "", slides[-1]).replace("\n", " ")
-            text = re.sub(r"\s+", " ", text).strip().replace(" & ", " &<br>")
-            slides[-1] = "layout: center\nclass: lo-title-slide\n---\n# " + text
+            text = re.sub(r"\s+", " ", text).strip()
+            text = text.replace("&", "&amp;").replace(" &amp; ", " &amp;<br>")
+            slides[-1] = '<h1 class="lo-title-h1">' + text + '</h1>'
+        slides = [x.replace("https://colearn.social/@lernos", "https://mastodon.social/@lernos").replace("@lern_os", "@lernos") for x in slides]
     front = f'''---
 theme: default
 title: "{title}"

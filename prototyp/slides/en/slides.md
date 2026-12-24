@@ -35,7 +35,7 @@ colorSchema: dark
 
 # Learning
 
-<table><tr><td>Formal Learning</td><td>Informal Learning</td></tr><tr><td><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/HNL_Wiki_Wiki_Bus.jpg/320px-HNL_Wiki_Wiki_Bus.jpg" alt=""></td><td><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Cycling_Amsterdam.jpg/320px-Cycling_Amsterdam.jpg" alt=""></td></tr></table>
+<table><tr><td>Formal Learning</td><td>Informal Learning</td></tr><tr><td><img src="./images/hnl-wiki-wiki-bus.jpg" alt=""></td><td><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Cycling_Amsterdam.jpg/320px-Cycling_Amsterdam.jpg" alt=""></td></tr></table>
 
 ---
 
@@ -126,7 +126,7 @@ living in a world of continuous questioning and re-learning**.</small>
 
 - Website: [lernos.org](https://lernos.org/)
 
-- Twitter: [@lern_os](https://twitter.com/lern_os)
+- Twitter: [@lernos](https://twitter.com/lern_os)
 
 - Twitter Community: [LearningMindset](https://twitter.com/i/communities/1494430902381944836)
 

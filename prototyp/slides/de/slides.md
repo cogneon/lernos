@@ -53,7 +53,7 @@ colorSchema: dark
 
 # Lernen
 
-<table><tr><td>Formelles Lernen</td><td>Informelles Lernen</td></tr><tr><td><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/HNL_Wiki_Wiki_Bus.jpg/320px-HNL_Wiki_Wiki_Bus.jpg" alt=""></td><td><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Cycling_Amsterdam_03.jpg/320px-Cycling_Amsterdam_03.jpg" alt=""></td></tr></table>
+<table><tr><td>Formelles Lernen</td><td>Informelles Lernen</td></tr><tr><td><img src="./images/hnl-wiki-wiki-bus.jpg" alt=""></td><td><img src="./images/cycling-amsterdam.jpg" alt=""></td></tr></table>
 
 ---
 
@@ -131,7 +131,7 @@ colorSchema: dark
 
 - Website: [lernos.org](https://lernos.org/)
 
-- Mastodon: [@lern_os](https://colearn.social/@lernos) (Hashtag: #lernos)
+- Mastodon: [@lernos](https://mastodon.social/@lernos) (Hashtag: #lernos)
 
 - Linkedin: [Seite lernOS](https://www.linkedin.com/showcase/lern-os/) (Hashtag: #lernos)
 
@@ -143,7 +143,4 @@ colorSchema: dark
 
 ---
 
-layout: center
-class: lo-title-slide
----
-# KEEP CALM &<br> LEARN ON
+<h1 class="lo-title-h1">KEEP CALM &amp;<br> LEARN ON</h1>
