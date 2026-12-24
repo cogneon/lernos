@@ -194,11 +194,11 @@ body:has(.lo-page) .md-main { display: none; }
 .lo-tags--links li { background: var(--lo-orange-soft); }
 .lo-events__ics { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; margin-top: 1.5rem; font-size: .75rem; }
 .lo-termine { display: grid; gap: 1rem; }
-.lo-termin { display: grid; grid-template-columns: 1fr; gap: 1rem; padding: 1rem; border: 1px solid var(--lo-line); border-radius: var(--lo-radius); background: var(--lo-card); box-shadow: var(--lo-shadow); color: var(--lo-ink) !important; text-decoration: none !important; transition: transform .18s ease, border-color .18s ease; }
+.lo-termin { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 1rem; padding: 1rem; border: 1px solid var(--lo-line); border-radius: var(--lo-radius); background: var(--lo-card); box-shadow: var(--lo-shadow); color: var(--lo-ink) !important; text-decoration: none !important; transition: transform .18s ease, border-color .18s ease; }
 .lo-termin:hover { transform: translateY(-3px); border-color: rgba(255,102,0,.45); }
-@media screen and (min-width: 48em) { .lo-termin { grid-template-columns: 190px 1fr; align-items: stretch; } }
-.lo-termin__bild { display: block; border-radius: 12px; overflow: hidden; aspect-ratio: 16 / 9; }
-.lo-termin__bild img { width: 100%; height: 100%; object-fit: cover; display: block; }
+@media screen and (min-width: 48em) { .lo-termin { grid-template-columns: 160px minmax(0, 1fr); align-items: center; } }
+.lo-termin__bild { display: block; align-self: start; border-radius: 12px; overflow: hidden; aspect-ratio: 16 / 9; }
+.lo-termin__bild img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
 .lo-termin__datum { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: .9rem; border-radius: 12px; background: var(--lo-orange-soft); color: var(--lo-orange); min-height: 110px; }
 .lo-termin__datum strong { font-size: 1.8rem; line-height: 1; font-weight: 800; }
 .lo-termin__datum span { font-size: .68rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; margin-top: .25rem; text-align: center; }
