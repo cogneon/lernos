@@ -1,0 +1,63 @@
+name: Veröffentlichen
+
+# Baut die Website und veröffentlicht sie auf GitHub Pages.
+#   - bei jedem Merge nach master
+#   - mehrmals täglich (Zeiten unten): vordatierte Beiträge und Termine
+#   - von Hand: Actions -> Veröffentlichen -> Run workflow
+#
+# Voraussetzung: Repo Settings -> Pages -> Source = GitHub Actions.
+
+on:
+  push:
+    branches: [master]
+  # GitHub startet geplante Läufe oft Stunden zu spät oder lässt sie aus,
+  # deshalb mehrere über den Tag verteilt (Zeiten UTC).
+  schedule:
+    - cron: "23 3 * * *"    # 04:23 MEZ: vordatierte Beiträge/ Termine
+    - cron: "43 10 * * *"   # 11:43 MEZ: zweiter Lauf
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    defaults:
+      run:
+        working-directory: prototyp
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: prototyp/requirements.txt
+      - run: pip install -r requirements.txt
+      - name: Tests
+        run: python -m pytest -q tests
+      - name: Termine und Blog-Daten erzeugen
+        run: |
+          python scripts/build_events.py
+          python scripts/build_blog.py
+      - name: Website bauen
+        run: zensical build
+      - name: Linkprüfung (interne Links)
+        run: python scripts/check_links.py --report-only
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: prototyp/site
+      - name: Veröffentlichen
+        id: deployment
+        uses: actions/deploy-pages@v4

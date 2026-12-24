@@ -37,7 +37,7 @@ Auf dieser Seite sammeln wir **Veröffentlichungen rund um lernOS**. Dazu gehör
 
 ## 2021
 
-* [Barcamp DiversityStoryThatMatter]([https://hopin.com/events/diversitystoriesthatmatter) am 10.12. (online)
+* [Barcamp DiversityStoryThatMatter](https://hopin.com/events/diversitystoriesthatmatter) am 10.12. (online)
 * Session [ISO 30401 mit dem lernOS für Organisationen Canvas](https://www.youtube.com/watch?v=gv5lynQlWEU) am 19.11.2021 auf dem KnowledgeCamp (#gkc21)
 * Session [Making-of lernOS Convention 2021](https://www.youtube.com/watch?v=fk4rz86pahM) am 23.07.2021
 * lernOS Convention 2021 "Agil trifft Lernende Organisation" vom 24.-25.06.2021 online ([Dokumentation](https://wiki.cogneon.de/LernOS_Convention_2021), [Video](https://www.youtube.com/watch?v=5v_Gcvdy3no))

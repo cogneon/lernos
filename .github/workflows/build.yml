@@ -1,0 +1,40 @@
+name: Build
+
+on:
+  pull_request:
+  push:
+    branches: [master]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: prototyp
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: prototyp/requirements.txt
+      - run: pip install -r requirements.txt
+      - name: Tests
+        run: python -m pytest -q tests
+      - name: Termine und Blog-Daten erzeugen
+        run: |
+          python scripts/build_events.py
+          python scripts/build_blog.py
+      - name: Website bauen
+        run: zensical build
+      - name: Linkprüfung (interne Links, ohne fremde Websites)
+        run: python scripts/check_links.py --report-only
+      - uses: actions/upload-artifact@v5
+        with:
+          name: pruefberichte
+          path: |
+            prototyp/migration/link-check.md
+          retention-days: 3

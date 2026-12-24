@@ -38,7 +38,7 @@ Die **lernOS Toolbox** stellt Leitfäden zum Erlernen bewährter Methoden, Tools
 
 **Hinweis:** Die Inhalte aller Leitfäden stehen **kostenfrei** unter [Creative Commons Namensnennung 4.0 International Lizenz](https://creativecommons.org/licenses/by/4.0/deed.de) (CC BY) zur Verfügung, sie können (und sollen) im **Internet und Intranet** gerne **geteilt und bearbeitet** werden.
 
-<a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank"><img src="../images/cc-by.png" /></a>
+<a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank"><img src="../images/cc-by.svg" /></a>
 
 ## Leitfäden im Entstehen
 Einige Leitfäden sind gerade im Entstehen (0.x Version) und noch nicht getestet (s.a. [lernOS Leitfaden Status](https://community.cogneon.de/t/lernos-leitfaden-status/3908)):

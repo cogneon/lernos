@@ -19,7 +19,7 @@ Deswegen wollen wir ab 2024 das **lernOS Kernteam** etablieren, das dem Zweck de
 
 2. **Team Kommunikation** (Sandra und Gabriele, aus der Kommunikation der [loscon23](https://wiki.cogneon.de/loscon23) hervorgegangen)
 
-3. Je ein:e **Vertreter:in aller Leitfäden** ([über 20 Stück]([lernOS Leitfaden Status - lernOS - CONNECT](https://community.cogneon.de/t/lernos-leitfaden-status/3908)), schon und demnächst veröffentlichte)
+3. Je ein:e **Vertreter:in aller Leitfäden** ([über 20 Stück, Status auf CONNECT](https://community.cogneon.de/t/lernos-leitfaden-status/3908)), schon und demnächst veröffentlichte)
 
 4. Die **lernOS Beiräte** (Vertreter:innen der sieben [lernOS Supporter](https://cogneon.github.io/lernos/de/3-support/#lernos-supporter-werden))
 
