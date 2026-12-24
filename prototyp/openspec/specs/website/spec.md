@@ -51,3 +51,11 @@ Matomo MUST cookielos mit Site-ID 5 eingebunden werden und nur auf `lernos.org` 
 #### Scenario: Tracking lokal
 - **WHEN** die Website lokal unter localhost geöffnet wird
 - **THEN** wird kein Matomo-Tracking ausgeführt.
+
+
+### Requirement: Fehlerseite
+Die Website MUST eine eigene 404-Seite mit freundlichem Text, Suche, Links zu Startseite, Blog, Termine, Leitfäden und Community sowie der Erdmännchen-Grafik `assets/images/meerkat-404.png` bereitstellen.
+
+#### Scenario: Unbekannte Adresse
+- **WHEN** eine nicht vorhandene URL geöffnet wird
+- **THEN** erscheint die 404-Seite mit Text, Grafik und Weiterverlinkungen.

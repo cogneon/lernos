@@ -46,7 +46,7 @@ Unter `/community/` MUST eine Landingpage mit Beschreibung der Community, dem Hi
 - **THEN** führen klare Links zu CONNECT, zur lernOS Convention (`/loscon/`) und zum lernOS Meetup.
 
 ### Requirement: Slidev-Präsentationen
-Die Präsentationen MUST als Slidev-Markdown unter `slides/de/slides.md` und `slides/en/slides.md` gepflegt werden. Der Build MUST daraus `/de-slides/` und `/en-slides/` erzeugen. Inhalt und Format MUST der bisherigen Präsentation entsprechen: dunkles Night-Theme, Titel und Bilder horizontal zentriert, Inhalte vertikal zentriert, Bilder auf max. 42 % Höhe begrenzt (Sonderfälle 38 %), Aufzählungen linksbündig, Zitatfolie als Blockquote und die "KEEP CALM & LEARN ON"-Folie mit orangem Hintergrund und weißer zweizeiliger Schrift.
+Die Präsentationen MUST als Slidev-Markdown unter `slides/de/slides.md` und `slides/en/slides.md` gepflegt werden. Der Build MUST daraus `/de-slides/` und `/en-slides/` erzeugen und mit Hash-Routing (`--router-mode hash`) arbeiten, damit ein Reload auf einer Folie keinen 404 erzeugt. Inhalt und Format MUST der bisherigen Präsentation entsprechen: dunkles Night-Theme, Titel und Bilder horizontal zentriert, Inhalte vertikal zentriert, Bilder auf max. 42 % Höhe begrenzt (Sonderfälle 38 %), Aufzählungen linksbündig, Zitatfolie als Blockquote und die "KEEP CALM & LEARN ON"-Folie mit orangem Hintergrund und weißer zweizeiliger Schrift.
 
 #### Scenario: Präsentation bauen
 - **WHEN** `npm run build` im Ordner `slides/` ausgeführt wird
