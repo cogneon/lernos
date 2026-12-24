@@ -98,7 +98,7 @@ pymdownx.superfences = {}
 pymdownx.tasklist.custom_checkbox = true
 
 [project.extra]
-mastodon = "https://colearn.social/@lernos"
+mastodon = "https://mastodon.social/@lernos"
 
 [project.extra.matomo]
 url = "https://analytics.cogneon.de/"
