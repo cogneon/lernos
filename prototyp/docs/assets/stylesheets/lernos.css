@@ -279,3 +279,10 @@ body:has(.lo-page) .md-main { display: none; }
 .lo-blog-abo p { margin: 0 0 .4rem; }
 .lo-blog-abo p:last-child { margin-bottom: 0; }
 .lo-blog-abo a { color: var(--lo-orange); }
+
+.lo-guide__link { display: flex; flex-direction: column; color: inherit !important; text-decoration: none !important; flex: 1; }
+.lo-guide__maintainer { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; padding: .65rem 1rem .85rem; border-top: 1px solid var(--lo-line); font-size: .66rem; }
+.lo-guide__maintainer-label { color: var(--lo-muted); text-transform: uppercase; letter-spacing: .07em; font-size: .58rem; font-weight: 800; }
+.lo-maintainer { display: inline-flex; align-items: center; gap: .3rem; padding: .18rem .5rem .18rem .25rem; border-radius: 999px; background: var(--lo-soft); color: var(--lo-ink) !important; text-decoration: none !important; font-weight: 650; }
+.lo-maintainer:hover { background: var(--lo-orange-soft); color: var(--lo-orange) !important; }
+.lo-maintainer img { width: 18px; height: 18px; border-radius: 50%; display: block; }

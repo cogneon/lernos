@@ -28,18 +28,31 @@
       <div class="lo-raster">
         {% for g in guides %}
           {% if bereich.tag in g.tags %}
-          <a class="lo-guide" href="{{ g.link }}"{% if '://' in g.link %} target="_blank" rel="noopener"{% endif %}>
-            <span class="lo-guide__cover">
-              <img src="{{ g.cover | url }}" alt="" loading="lazy">
-              {% if g.neu %}<span class="lo-badge lo-badge--neu">Neu</span>{% endif %}
-            </span>
-            <span class="lo-guide__body">
-              <span class="lo-guide__title">{{ g.titel }}</span>
-              <span class="lo-guide__desc">{{ g.beschreibung }}</span>
-              <span class="lo-guide__meta">{{ g.datum }} · {{ g.sprachen }} · {{ g.formate }}</span>
-              <span class="lo-status lo-status--{{ g.status }}">{{ g.status_text }}</span>
-            </span>
-          </a>
+          <div class="lo-guide">
+            <a class="lo-guide__link" href="{{ g.link }}"{% if '://' in g.link %} target="_blank" rel="noopener"{% endif %}>
+              <span class="lo-guide__cover">
+                <img src="{{ g.cover | url }}" alt="" loading="lazy">
+                {% if g.neu %}<span class="lo-badge lo-badge--neu">Neu</span>{% endif %}
+              </span>
+              <span class="lo-guide__body">
+                <span class="lo-guide__title">{{ g.titel }}</span>
+                <span class="lo-guide__desc">{{ g.beschreibung }}</span>
+                <span class="lo-guide__meta">{{ g.datum }} · {{ g.sprachen }} · {{ g.formate }}</span>
+                <span class="lo-status lo-status--{{ g.status }}">{{ g.status_text }}</span>
+              </span>
+            </a>
+            {% if g.maintainer %}
+            <div class="lo-guide__maintainer">
+              <span class="lo-guide__maintainer-label">Maintainer</span>
+              {% for m in g.maintainer %}
+              <a class="lo-maintainer" href="https://github.com/{{ m.github }}" target="_blank" rel="noopener">
+                <img src="https://github.com/{{ m.github }}.png?size=64" alt="" width="18" height="18" loading="lazy">
+                <span>{{ m.name | d("@" ~ m.github) }}</span>
+              </a>
+              {% endfor %}
+            </div>
+            {% endif %}
+          </div>
           {% endif %}
         {% endfor %}
       </div>

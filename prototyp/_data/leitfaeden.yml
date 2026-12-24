@@ -1,5 +1,8 @@
 - titel: "lernOS KI Leitfaden"
   slug: "lernos-ki"
+  maintainer:
+    - github: simondueckert
+      name: Simon Dückert
   beschreibung: "KI-Kompetenz aufbauen, KI sinnvoll einsetzen und die eigene Arbeit mit KI gestalten."
   cover: "assets/covers/ki.svg"
   datum: "2026-10-01"
@@ -12,6 +15,9 @@
   link: "https://cogneon.github.io/lernos-ai/de/"
 - titel: "lernOS für Dich"
   slug: "lernos-for-you"
+  maintainer:
+    - github: simondueckert
+      name: Simon Dückert
   beschreibung: "Der Einstieg in lernOS: Lernpfade zu Produktivität, Zielorientierung und Working Out Loud."
   cover: "assets/covers/for-you.svg"
   datum: "2024-06-01"
@@ -24,6 +30,9 @@
   link: "https://cogneon.github.io/lernos-for-you/de/"
 - titel: "lernOS für Organisationen"
   slug: "lernos-for-organizations"
+  maintainer:
+    - github: simondueckert
+      name: Simon Dückert
   beschreibung: "Wege zur Lernenden Organisation - gemeinsam lernen, Wissen teilen, Veränderung gestalten."
   cover: "assets/covers/org.svg"
   datum: "2026-08-01"
