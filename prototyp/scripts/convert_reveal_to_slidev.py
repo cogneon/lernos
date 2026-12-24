@@ -38,7 +38,7 @@ def inline(node) -> str:
         width = node.get("width")
         if width:
             return f'<img src="{src}" width="{width}" alt="{node.get("alt", "")}">'
-        return f'![{node.get("alt", "")}]({src})'
+        return f'<img src="{src}" alt="{node.get("alt", "")}">'
     if tag in ("span", "p"):
         return inner
     return inner
@@ -49,11 +49,15 @@ def block(sec) -> str:
         if not isinstance(child, Tag):
             continue
         if child.name in ("h1", "h2", "h3"):
-            lines.append(f"# {inline(child).strip()}")
+            lines.append(f"# {inline(child).strip().replace(chr(10), '<br>')}")
         elif child.name == "p":
-            txt = inline(child).strip()
-            if txt:
-                lines.append(txt)
+            small = child.find("small")
+            if small:
+                lines.append("> " + inline(small).strip())
+            else:
+                txt = inline(child).strip()
+                if txt:
+                    lines.append(txt)
         elif child.name in ("ul", "ol"):
             for i, li in enumerate(child.find_all("li", recursive=False), 1):
                 prefix = f"{i}." if child.name == "ol" else "-"
@@ -93,6 +97,10 @@ def convert(lang: str, title: str):
         first = re.sub(r"<[^>]+>", "", slides[0]).strip()
         if not first or slides[0].lstrip().startswith(("!", "<img")):
             slides[0] = '![lernOS](./images/lernOS-logo-white.svg)'
+        if slides and "KEEP CALM" in slides[-1].upper():
+            text = re.sub(r"^#\s*", "", slides[-1]).replace("\n", " ")
+            text = re.sub(r"\s+", " ", text).strip().replace(" & ", " &<br>")
+            slides[-1] = "layout: center\nclass: lo-title-slide\n---\n# " + text
     front = f'''---
 theme: default
 title: "{title}"

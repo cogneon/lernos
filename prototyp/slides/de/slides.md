@@ -33,7 +33,7 @@ colorSchema: dark
 
 # Warum [Creative Commons](https://creativecommons.org/)?
 
-<small>Gesellschaften, die mehr Energie darauf verwenden, sich um Verwertung von bestehendem Wissen und Informationen zu kümmern bzw. um die Sicherung von Verwertungsansprüchen, als auf die Rahmenbedingungen, die die Produktion von neuem Wissen begünstigen, sind in einer ökonomischen, wissenschaftlichen, politischen, kulturellen und gesellschaftlichen Abwärtsentwicklung.</small>
+> <small>Gesellschaften, die mehr Energie darauf verwenden, sich um Verwertung von bestehendem Wissen und Informationen zu kümmern bzw. um die Sicherung von Verwertungsansprüchen, als auf die Rahmenbedingungen, die die Produktion von neuem Wissen begünstigen, sind in einer ökonomischen, wissenschaftlichen, politischen, kulturellen und gesellschaftlichen Abwärtsentwicklung.</small>
 
 **Prof. Rainer Kuhlen**
 
@@ -53,7 +53,7 @@ colorSchema: dark
 
 # Lernen
 
-<table><tr><td>Formelles Lernen</td><td>Informelles Lernen</td></tr><tr><td>![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/HNL_Wiki_Wiki_Bus.jpg/320px-HNL_Wiki_Wiki_Bus.jpg)</td><td>![](https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Cycling_Amsterdam_03.jpg/320px-Cycling_Amsterdam_03.jpg)</td></tr></table>
+<table><tr><td>Formelles Lernen</td><td>Informelles Lernen</td></tr><tr><td><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/HNL_Wiki_Wiki_Bus.jpg/320px-HNL_Wiki_Wiki_Bus.jpg" alt=""></td><td><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Cycling_Amsterdam_03.jpg/320px-Cycling_Amsterdam_03.jpg" alt=""></td></tr></table>
 
 ---
 
@@ -143,5 +143,7 @@ colorSchema: dark
 
 ---
 
-# KEEP CALM &
- LEARN ON
+layout: center
+class: lo-title-slide
+---
+# KEEP CALM &<br> LEARN ON

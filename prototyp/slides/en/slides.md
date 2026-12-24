@@ -15,7 +15,7 @@ colorSchema: dark
 
 # Why [Creative Commons](https://creativecommons.org/)?
 
-<small>Societies that devote more energy to the exploitation of existing knowledge and information or to securing intellectual property rights than to the framework conditions that favor the production of new knowledge are in a downward economic, scientific, political, cultural and social trend.</small>
+> <small>Societies that devote more energy to the exploitation of existing knowledge and information or to securing intellectual property rights than to the framework conditions that favor the production of new knowledge are in a downward economic, scientific, political, cultural and social trend.</small>
 
 **Prof. Rainer Kuhlen**
 
@@ -35,7 +35,7 @@ colorSchema: dark
 
 # Learning
 
-<table><tr><td>Formal Learning</td><td>Informal Learning</td></tr><tr><td>![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/HNL_Wiki_Wiki_Bus.jpg/320px-HNL_Wiki_Wiki_Bus.jpg)</td><td>![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Cycling_Amsterdam.jpg/320px-Cycling_Amsterdam.jpg)</td></tr></table>
+<table><tr><td>Formal Learning</td><td>Informal Learning</td></tr><tr><td><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/HNL_Wiki_Wiki_Bus.jpg/320px-HNL_Wiki_Wiki_Bus.jpg" alt=""></td><td><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Cycling_Amsterdam.jpg/320px-Cycling_Amsterdam.jpg" alt=""></td></tr></table>
 
 ---
 
@@ -69,14 +69,14 @@ colorSchema: dark
 
 # Google’s [Innovative Mindset](https://www.forbes.com/sites/quentinhardy/2011/07/16/googles-innovation-and-everyones/)
 
-<small>Google proved that you could **systematize innovation** and create an environment where you could **ask why** things are the way they are, and **wonder if** they can be done in a different way - where you **look outside** your own field for an idea.</small>
+> <small>Google proved that you could **systematize innovation** and create an environment where you could **ask why** things are the way they are, and **wonder if** they can be done in a different way - where you **look outside** your own field for an idea.</small>
 
-<small>Early on we put in a **system of mechanisms for innovating**, the so-called **70/20/10 system**. This was a principle that everyone should spend **70%** of their time on their **core job**, **20%** as part of **another team**, and **10%** on something **blue sky**.</small>
+> <small>Early on we put in a **system of mechanisms for innovating**, the so-called **70/20/10 system**. This was a principle that everyone should spend **70%** of their time on their **core job**, **20%** as part of **another team**, and **10%** on something **blue sky**.</small>
 
-<small>The critical issue is to build the **habits of mind**, from the executive suite to the shop floor, that encourage an **innovative mindset,
+> <small>The critical issue is to build the **habits of mind**, from the executive suite to the shop floor, that encourage an **innovative mindset,
 living in a world of continuous questioning and re-learning**.</small>
 
-*<small>[Eric Schmidt](https://en.wikipedia.org/wiki/Eric_Schmidt) - Ex-CEO of Google</small>*
+> <small>[Eric Schmidt](https://en.wikipedia.org/wiki/Eric_Schmidt) - Ex-CEO of Google</small>
 
 ---
 
@@ -138,11 +138,10 @@ living in a world of continuous questioning and re-learning**.</small>
 
 ---
 
-# KEEP CALM &
- LEARN ON
+# KEEP CALM &<br> LEARN ON
 
 ---
 
 # Contact
 
-<table><tr><td><a href="https://www.linkedin.com/in/simondueckert/" target="_blank"><img src="https://transfer.cogneon.de/lernos/simon-dueckert.jpg" width="60%" alt=""></a></td><td>![](https://transfer.cogneon.de/lernos/qr-vcard-simondueckert.png)</td></tr></table>
+<table><tr><td><a href="https://www.linkedin.com/in/simondueckert/" target="_blank"><img src="https://transfer.cogneon.de/lernos/simon-dueckert.jpg" width="60%" alt=""></a></td><td><img src="https://transfer.cogneon.de/lernos/qr-vcard-simondueckert.png" alt=""></td></tr></table>
