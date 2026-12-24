@@ -20,6 +20,8 @@ nav = [
   ] },
   { "Leitfäden" = "leitfaeden.md" },
   { "Community" = [
+    "community/index.md",
+    "community/lernos-meetup.md",
     "events/index.md",
     "contribute.md",
     "create-guide.md",
@@ -115,7 +117,7 @@ url = "leitfaeden/"
 
 [[project.extra.menu]]
 titel = "Community"
-url = "events/"
+url = "community/"
 
 [[project.extra.menu]]
 titel = "Für Organisationen"

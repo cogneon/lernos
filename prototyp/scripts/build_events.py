@@ -207,6 +207,7 @@ def build(today=None):
     daten = {"kommend": [lang(e) for e in kommend], "archiv": archiv,
              "zeiten": {e["url"]: e["zeitraum"] for e in events},
              "kategorien_je_termin": {e["url"]: [list(k) for k in e["kategorien"]] for e in events},
+             "kommend_je_kategorie": {s: [lang(e) for e in c["termine"] if e["ende"].date() >= today] for s, c in kategorien.items()},
              "anmeldung": {e["url"]: e["anmeldung"] for e in events if e["anmeldung"] and e["ende"].date() >= today},
              "schema": {e["url"]: event_jsonld(e, SITE_URL) for e in events},
              "kategorien": [{"titel": c["titel"], "url": f"events/kategorie/{s}/", "anzahl": len(c["termine"])}

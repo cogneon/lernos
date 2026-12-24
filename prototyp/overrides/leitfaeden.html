@@ -5,6 +5,7 @@
 {% block container %}{% endblock %}
 {% block hero %}
 {% set guides = config.extra.leitfaeden | d([]) %}
+{% set entstehen = config.extra.leitfaeden_entstehen | d([]) %}
 {% set bereiche = [
   {"titel": "Neu und aktualisiert", "tag": "Neu"},
   {"titel": "lernOS Core", "tag": "Core"},
@@ -59,6 +60,27 @@
     </div>
   </section>
   {% endfor %}
+
+  {% if entstehen %}
+  <section class="lo-section lo-section--soft">
+    <div class="lo-wrap">
+      <div class="lo-headline">
+        <h2 class="lo-h2 lo-h2--klein">Leitfäden im Entstehen</h2>
+        <span class="lo-muted">Diese Leitfäden werden gerade von der Community entwickelt</span>
+      </div>
+      <div class="lo-raster">
+        {% for e in entstehen %}
+        <div class="lo-card lo-entsteht">
+          <span class="lo-card__icon">In Arbeit</span>
+          <span class="lo-card__title">{{ e.titel }}</span>
+          <span class="lo-card__text">{{ e.beschreibung }}</span>
+          <span><a class="lo-button lo-button--sekundaer lo-button--klein" href="{{ e.link }}">{{ e.cta }}</a></span>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+  {% endif %}
 
   <section class="lo-section lo-section--dunkel">
     <div class="lo-wrap lo-cta">
