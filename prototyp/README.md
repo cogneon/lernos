@@ -58,3 +58,13 @@ Die Startseite zeigt automatisch die letzten fünf Beiträge. Nach neuen Beiträ
 ```bash
 python3 scripts/build_blog.py
 ```
+
+## Hero-Animation anpassen
+
+In `docs/assets/javascripts/hero.js` stehen oben im Objekt `CONFIG` die Stellschrauben:
+
+- `circlesDesktop` / `circlesMobile`: Anzahl der Gruppen
+- `soloPeopleDesktop` / `soloPeopleMobile`: Einzelpersonen ohne Circle
+- `moveSpeed` / `rotationSpeed`: Tempo
+
+Einfach Werte ändern und `zensical serve` neu laden.

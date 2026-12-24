@@ -25,7 +25,7 @@ nav = [
     "create-guide.md",
   ] },
   { "Für Organisationen" = "for-organizations.md" },
-  { "loscon" = "loscon/index.md" },
+  { "lernOS Convention" = "loscon/index.md" },
   { "Blog" = "blog/" },
 ]
 
@@ -122,7 +122,7 @@ titel = "Für Organisationen"
 url = "for-organizations/"
 
 [[project.extra.menu]]
-titel = "loscon"
+titel = "lernOS Convention"
 url = "loscon/"
 
 [[project.extra.menu]]

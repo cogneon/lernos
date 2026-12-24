@@ -3,7 +3,9 @@
 from __future__ import annotations
 import datetime as dt
 import re
+from email.utils import format_datetime
 from pathlib import Path
+from xml.sax.saxutils import escape
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -57,3 +59,28 @@ posts.sort(key=lambda p: (p["date"], p["url"]), reverse=True)
 latest = [{k: p[k] for k in ("datum", "titel", "url")} for p in posts[:5]]
 OUT.write_text(yaml.safe_dump(latest, allow_unicode=True, sort_keys=False, width=1000), encoding="utf-8")
 print(f"{len(latest)} Beiträge nach {OUT.relative_to(ROOT)} geschrieben")
+
+# RSS-Feed fuer Blog-Abos erzeugen
+items = []
+for p in posts[:30]:
+    pub = dt.datetime.combine(p["date"], dt.time(6, 0), tzinfo=dt.timezone.utc)
+    link = "https://lernos.org/" + p["url"]
+    items.append(
+        "    <item>\n"
+        f"      <title>{escape(p['titel'])}</title>\n"
+        f"      <link>{escape(link)}</link>\n"
+        f"      <guid isPermaLink=\"true\">{escape(link)}</guid>\n"
+        f"      <pubDate>{format_datetime(pub)}</pubDate>\n"
+        "    </item>"
+    )
+feed = (
+    '<?xml version="1.0" encoding="UTF-8"?>\n'
+    '<rss version="2.0">\n  <channel>\n'
+    '    <title>lernOS Blog</title>\n'
+    '    <link>https://lernos.org/blog/</link>\n'
+    '    <description>Aktuelles aus der lernOS Community</description>\n'
+    '    <language>de</language>\n'
+    + "\n".join(items) + "\n  </channel>\n</rss>\n"
+)
+(ROOT / "docs" / "feed.xml").write_text(feed, encoding="utf-8")
+print("RSS-Feed nach docs/feed.xml geschrieben")

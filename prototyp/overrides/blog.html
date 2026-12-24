@@ -1,0 +1,24 @@
+{#- Blog-Übersicht mit Abo-Hinweis oben (Zensical-Blog-Plugin). -#}
+{% extends "main.html" %}
+{% block container %}
+  <div class="md-content" data-md-component="content">
+    <div class="md-content__inner">
+      <header class="md-typeset">
+        <a id="__skip" tabindex="-1"></a>
+        {{ page.content }}
+        <div class="lo-blog-abo">
+          <p><strong>So kannst du den lernOS Blog abonnieren, um nichts zu verpassen:</strong></p>
+          <p>Dem <strong>lernOS Blog</strong> kannst du mit dem <a href="{{ 'feed.xml' | url }}">RSS-Feed</a> folgen – wer keinen Feedreader hat, kann <a href="https://netnewswire.com/" target="_blank" rel="noopener">NetNewsWire</a> für iOS oder <a href="https://github.com/FredJul/Flym" target="_blank" rel="noopener">Flym</a> für Android probieren. Wir informieren außerdem über die <a href="https://www.linkedin.com/showcase/lern-os" target="_blank" rel="noopener">LinkedIn-Seite</a>, den <a href="https://www.linkedin.com/newsletters/lernos-news-7305595387040456705/" target="_blank" rel="noopener">LinkedIn-Newsletter</a> und unter <a href="https://colearn.social/@lernos" target="_blank" rel="noopener">@lernos</a> auf <strong>Mastodon</strong>. Außerdem gibt es noch den <a href="https://podcasts.cogneon.io/@loa" target="_blank" rel="noopener">lernOS on Air Podcast</a> und die <a href="https://community.cogneon.de/c/lernos/73" target="_blank" rel="noopener">CONNECT Community</a> für Austausch und Diskussion.</p>
+        </div>
+      </header>
+      {% for post in posts %}
+        {% include "partials/post.html" %}
+      {% endfor %}
+      {% if pagination %}
+        {% block pagination %}
+          {% include "partials/pagination.html" %}
+        {% endblock %}
+      {% endif %}
+    </div>
+  </div>
+{% endblock %}

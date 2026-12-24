@@ -270,3 +270,12 @@ body:has(.lo-page) .md-main { display: none; }
 .chat-message-from-bot .chat-message-markdown { background-color: #fff !important; }
 .chat-input-send-button { background-color: #ff6600 !important; color: #fff !important; }
 .chat-input-send-button svg path { fill: #fff !important; }
+
+@media screen and (min-width: 60em) {
+  .lo-zwei.lo-terminseite__kopf { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 2.5rem; }
+}
+
+.lo-blog-abo { margin: 1rem 0 2rem; padding: 1rem 1.25rem; border-radius: var(--lo-radius); background: var(--lo-orange-soft); border: 1px solid rgba(255,102,0,.25); font-size: .8rem; line-height: 1.6; }
+.lo-blog-abo p { margin: 0 0 .4rem; }
+.lo-blog-abo p:last-child { margin-bottom: 0; }
+.lo-blog-abo a { color: var(--lo-orange); }

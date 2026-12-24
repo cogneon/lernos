@@ -9,6 +9,15 @@
   var W = 0, H = 0, dpr = 1, raf = 0, last = 0, time = 0;
   var nextEvent = 6000;
   var circles = [], outside = [], allPeople = [];
+  // Zum Ausprobieren: Anzahl und Tempo der Hero-Animation
+  var CONFIG = {
+    circlesDesktop: 18,      // Anzahl Gruppen auf breiten Bildschirmen
+    circlesMobile: 10,       // Anzahl Gruppen auf schmalen Bildschirmen
+    soloPeopleDesktop: 50,   // Einzelpersonen ohne Circle (breit)
+    soloPeopleMobile: 32,    // Einzelpersonen ohne Circle (schmal)
+    moveSpeed: 0.035,        // Bewegungstempo der Gruppen
+    rotationSpeed: 0.0012    // Drehtempo der Personen im Kreis
+  };
 
   function rand(a, b) { return a + Math.random() * (b - a); }
   function makePerson(angleOffset) {
@@ -45,7 +54,7 @@
   function seed() {
     circles = []; outside = []; allPeople = [];
     var area = rightBounds(), areaW = area.right - area.left;
-    var count = W > 760 ? Math.min(16, Math.max(12, Math.round(areaW / 65))) : Math.max(7, Math.min(10, Math.round(W / 55)));
+    var count = W > 760 ? CONFIG.circlesDesktop : CONFIG.circlesMobile;
     var sizes = [5, 4, 5, 2, 4, 5, 4, 2, 5, 4, 5, 2, 4, 5, 4, 5];
     var cols = Math.max(2, Math.round(Math.sqrt(count * areaW / Math.max(200, H - 80))));
     var rows = Math.ceil(count / cols);
@@ -58,14 +67,14 @@
       circles.push(c);
       allPeople.push.apply(allPeople, c.members);
     }
-    var outCount = Math.max(26, Math.round(W / 45));
+    var outCount = W > 760 ? CONFIG.soloPeopleDesktop : CONFIG.soloPeopleMobile;
     for (var j = 0; j < outCount; j++) {
       var ox = Math.random() < 0.8 ? rand(area.left, area.right) : rand(0, W);
       outside.push({ x: ox, y: Math.random() * H, vx: rand(-0.07, 0.07), vy: rand(-0.07, 0.07), r: rand(1, 2.2) });
     }
   }
   function updateCircle(c, dt, t) {
-    c.x += c.vx * dt * 0.035; c.y += c.vy * dt * 0.035;
+    c.x += c.vx * dt * CONFIG.moveSpeed; c.y += c.vy * dt * CONFIG.moveSpeed;
     c.vx += rand(-0.0012, 0.0012) * dt; c.vy += rand(-0.0012, 0.0012) * dt;
     var sp = Math.hypot(c.vx, c.vy), maxSpeed = 0.14;
     if (sp > maxSpeed) { c.vx *= maxSpeed / sp; c.vy *= maxSpeed / sp; }
@@ -75,7 +84,7 @@
     if (c.x > maxX) { c.x = maxX; c.vx = -Math.abs(c.vx); }
     if (c.y < margin + 8) { c.y = margin + 8; c.vy = Math.abs(c.vy); }
     if (c.y > H - margin - 8) { c.y = H - margin - 8; c.vy = -Math.abs(c.vy); }
-    c.rot += c.vr * dt * 0.0012;
+    c.rot += c.vr * dt * CONFIG.rotationSpeed;
     c.r = c.baseR * (1 + 0.15 * Math.sin(c.phase + t * 0.2));
     var n = c.members.length;
     for (var i = 0; i < n; i++) {
