@@ -91,3 +91,11 @@ npm run build
 ```
 
 Das erzeugt `docs/de-slides/` und `docs/en-slides/`; danach `zensical build` bzw. `zensical serve` ausführen. Die Workflows bauen die Folien automatisch mit.
+
+## Spezifikation und offene Punkte
+
+- `AGENTS.md` – Einstieg für Menschen und KI-Agenten
+- `openspec/project.md` – aktueller Stand, offene Punkte und Ideen
+- `openspec/specs/` – verbindliche Spezifikationen (Website, Leitfäden, Events, Inhalte, Chatbot, Betrieb)
+
+Nach Verhaltensänderungen zuerst die passende Spezifikation aktualisieren, dann implementieren.
