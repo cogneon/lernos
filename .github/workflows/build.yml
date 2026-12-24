@@ -29,6 +29,16 @@ jobs:
           python scripts/build_events.py
           python scripts/build_blog.py
           python scripts/build_podcast.py
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: prototyp/slides/package-lock.json
+      - name: Folien bauen (Slidev)
+        working-directory: prototyp/slides
+        run: |
+          npm ci
+          npm run build
       - name: Website bauen
         run: zensical build
       - name: Linkprüfung (interne Links, ohne fremde Websites)

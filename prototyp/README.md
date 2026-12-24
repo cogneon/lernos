@@ -78,3 +78,16 @@ python3 scripts/build_podcast.py
 ```
 
 Konfiguration in `inhalte/podcast.yml` (Feed, Titel, Text, Anzahl, Plattformen).
+
+## Präsentation (Slidev)
+
+Die Folien-Quellen liegen unter `slides/de/slides.md` und `slides/en/slides.md`.
+Bauen und veröffentlichen:
+
+```bash
+cd slides
+npm ci
+npm run build
+```
+
+Das erzeugt `docs/de-slides/` und `docs/en-slides/`; danach `zensical build` bzw. `zensical serve` ausführen. Die Workflows bauen die Folien automatisch mit.

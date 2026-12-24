@@ -5,8 +5,8 @@ text: >-
   Der Podcast mit Neuigkeiten und Geschichten aus der Welt der lernOS
   Community. Neue Folgen verpasst du nicht, wenn du den Podcast abonnierst.
 anzahl: 5
-bild: assets/images/podcast-loa.svg
-bild_alt: lernOS on Air Podcast
+bild: assets/images/podcast-aufnahme.jpg
+bild_alt: Podcast-Aufnahme mit Headsets vor dem lernOS-Banner
 plattformen:
   - id: castopod
   - id: apple

@@ -1,0 +1,5 @@
+:root { --slidev-theme-primary: #ff6600; }
+.slidev-layout h1 { color: #ff6600; font-weight: 800; }
+.slidev-layout a { color: #ff6600; }
+.slidev-layout strong { color: #1f2226; }
+.slidev-layout ul { line-height: 1.5; }
