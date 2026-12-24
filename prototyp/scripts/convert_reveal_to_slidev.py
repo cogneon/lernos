@@ -1,13 +1,12 @@
 #!/usr/bin/env python3
-"""Einmalige Konvertierung der alten reveal.js-Folien nach Slidev-Markdown."""
+"""Konvertiert die alten reveal.js-Folien (Pandoc-HTML) nach Slidev-Markdown."""
 from __future__ import annotations
 import re
-import sys
 from pathlib import Path
 from bs4 import BeautifulSoup, NavigableString, Tag
 
 ROOT = Path(__file__).resolve().parent.parent
-SRC = ROOT.parent / "presentation"
+SRC = ROOT.parent / "docs"
 OUT = ROOT / "slides"
 
 def inline(node) -> str:
@@ -21,21 +20,27 @@ def inline(node) -> str:
         return f"**{inner}**"
     if tag in ("em", "i"):
         return f"*{inner}*"
+    if tag == "small":
+        return f"<small>{inner}</small>"
     if tag == "a":
         href = node.get("href", "")
         if node.find("img"):
             img = node.find("img")
-            return f'<a href="{href}"><img src="{img.get("src", "")}" width="{img.get("width", "60%")}" alt="{img.get("alt", "")}"></a>'
+            src = img.get("src") or img.get("data-src") or ""
+            return f'<a href="{href}" target="_blank"><img src="{src}" width="{img.get("width", "60%")}" alt="{img.get("alt", "")}"></a>'
         return f"[{inner}]({href})"
     if tag == "code":
         return f"`{inner}`"
     if tag == "br":
         return "\n"
     if tag == "img":
+        src = node.get("src") or node.get("data-src") or ""
         width = node.get("width")
         if width:
-            return f'<img src="{node.get("src", "")}" width="{width}" alt="{node.get("alt", "")}">'
-        return f'![{node.get("alt", "")}]({node.get("src", "")})'
+            return f'<img src="{src}" width="{width}" alt="{node.get("alt", "")}">'
+        return f'![{node.get("alt", "")}]({src})'
+    if tag in ("span", "p"):
+        return inner
     return inner
 
 def block(sec) -> str:
@@ -53,6 +58,12 @@ def block(sec) -> str:
             for i, li in enumerate(child.find_all("li", recursive=False), 1):
                 prefix = f"{i}." if child.name == "ol" else "-"
                 lines.append(f"{prefix} {inline(li).strip()}")
+        elif child.name == "table":
+            rows = []
+            for tr in child.find_all("tr"):
+                cells = [inline(c).strip() for c in tr.find_all(["td", "th"])]
+                rows.append("<tr>" + "".join(f"<td>{c}</td>" for c in cells) + "</tr>")
+            lines.append("<table>" + "".join(rows) + "</table>")
         elif child.name in ("img", "a", "figure"):
             lines.append(inline(child).strip())
         elif child.name == "div":
@@ -70,7 +81,7 @@ def leaves(sec):
         yield sec
 
 def convert(lang: str, title: str):
-    soup = BeautifulSoup((SRC / lang / "index.html").read_text(encoding="utf-8"), "html.parser")
+    soup = BeautifulSoup((SRC / f"{lang}-slides" / "index.html").read_text(encoding="utf-8"), "html.parser")
     root = soup.select_one(".slides")
     slides = []
     for top in root.find_all("section", recursive=False):
@@ -78,19 +89,19 @@ def convert(lang: str, title: str):
             content = block(sec)
             if content:
                 slides.append(content)
-    # Erste Folie durch ein sauberes Cover ersetzen
-    if slides and not slides[0].lstrip().startswith("#"):
-        slides[0] = "# lernOS\n\n*Keep Calm & Learn On*"
+    if slides:
+        first = re.sub(r"<[^>]+>", "", slides[0]).strip()
+        if not first or slides[0].lstrip().startswith(("!", "<img")):
+            slides[0] = '![lernOS](./images/lernOS-logo-white.svg)'
     front = f'''---
 theme: default
 title: "{title}"
 info: |
   lernOS Präsentation ({lang.upper()})
-class: text-center
 highlighter: shiki
 transition: slide-left
 mdc: true
-colorSchema: light
+colorSchema: dark
 ---
 
 '''

@@ -1,5 +1,9 @@
 :root { --slidev-theme-primary: #ff6600; }
-.slidev-layout h1 { color: #ff6600; font-weight: 800; }
-.slidev-layout a { color: #ff6600; }
-.slidev-layout strong { color: #1f2226; }
-.slidev-layout ul { line-height: 1.5; }
+.slidev-layout { background: #191919; color: #e8e8e8; }
+.slidev-layout h1, .slidev-layout h2, .slidev-layout h3 { color: #ffffff; font-weight: 700; }
+.slidev-layout a { color: #ff8533; }
+.slidev-layout strong { color: #ffffff; }
+.slidev-layout small { color: #bbbbbb; font-size: .78em; }
+.slidev-layout table { border-collapse: collapse; margin: 0 auto; }
+.slidev-layout td { padding: .35rem 1rem; vertical-align: top; text-align: center; }
+.slidev-layout img[alt="lernOS"] { width: 55%; max-width: 600px; margin: 0 auto; display: block; }

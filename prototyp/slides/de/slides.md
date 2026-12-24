@@ -3,210 +3,143 @@ theme: default
 title: "lernOS in a Nutshell (DE)"
 info: |
   lernOS Präsentation (DE)
-class: text-center
 highlighter: shiki
 transition: slide-left
 mdc: true
-colorSchema: light
+colorSchema: dark
 ---
 
-# lernOS
+![lernOS](./images/lernOS-logo-white.svg)
 
-*Keep Calm & Learn On*
+---
+
+# lernOS in a Nutshell
+
+<img src="https://cogneon.github.io/lernos-sketchnoting/en/sketchnotes/lernos_in_a_nutshell.png" width="60%" alt="">
+
+---
+
+# OECD Learning Compass 2030
+
+<a href="https://www.oecd.org/en/data/tools/oecd-learning-compass-2030.html" target="_blank"><img src="https://cdn.prod.website-files.com/58dfd12c70aaf3d168cd5258/5f61b86079c698935860d841_Lernkompass_deutsch.jpg" width="60%" alt=""></a>
+
+---
+
+# DigKomp: 21 Future Skills
+
+<a href="https://joint-research-centre.ec.europa.eu/scientific-activities-z/education-and-training/digital-transformation-education/digital-competence-framework-citizens-digcomp_en" target="_blank"><img src="https://joint-research-centre.ec.europa.eu/sites/default/files/styles/embed_large_2x/public/2022-12/digcomp%20home.jpg?itok=Ht5UQ2Wp" width="80%" alt=""></a>
+
+---
+
+# Warum [Creative Commons](https://creativecommons.org/)?
+
+<small>Gesellschaften, die mehr Energie darauf verwenden, sich um Verwertung von bestehendem Wissen und Informationen zu kümmern bzw. um die Sicherung von Verwertungsansprüchen, als auf die Rahmenbedingungen, die die Produktion von neuem Wissen begünstigen, sind in einer ökonomischen, wissenschaftlichen, politischen, kulturellen und gesellschaftlichen Abwärtsentwicklung.</small>
+
+**Prof. Rainer Kuhlen**
 
 ---
 
 # Warum lernOS?
 
-- **Ständige Veränderung** und unser **zukünftiges Wohlergehen** erfordern **kontinuierliches Lernen**.
+- **Treiber 1:** Immer mehr [Veränderung](https://de.wikipedia.org/wiki/VUCA) in allen Lebenslagen
 
-- **Lebenslanges Lernen** sowie das **Lernen in Teams** und **Organisationen** sichern uns allen eine **gute Zukunft**.
+- **Treiber 2:** Wandel der Arbeitswelt [durch Automatisierung](https://www.bmas.de/DE/Service/Publikationen/Forschungsberichte/forschungsbericht-fb-455.html)
 
-- lernOS bietet **frei und [offen](https://opendefinition.org/od/2.1/de/) verfügbare Leitfäden**, mit denen das **selbstgesteuerte Lernen** auf allen Ebenen gefördert wird.
+- **Treiber 3:** [Demografischer Wandel](https://de.wikipedia.org/wiki/Demografischer_Wandel) und [Fachkräftemangel](https://de.wikipedia.org/wiki/Fachkr%C3%A4ftemangel)
 
----
-
-# Quellen
-
-- [OECD Learning Framework 2030](http://www.oecd.org/education/2030/E2030%20Position%20Paper%20(05.04.2018).pdf)
-
-- [Mozilla Web Literacy Skills](https://foundation.mozilla.org/en/initiatives/web-literacy/)
-
-- [DigComp 2.1 Competence Framework](https://ec.europa.eu/jrc/en/publication/eur-scientific-and-technical-research-reports/digcomp-21-digital-competence-framework-citizens-eight-proficiency-levels-and-examples-use)
-
-- [McKinsey's The Rise of the Networked Enterprise](https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/the-rise-of-the-networked-enterprise-web-20-finds-its-payday)
-
-- Example: [Bosch Learning Company](https://www.focus.de/finanzen/experten/investition-in-bildung-mehr-denn-je-setzt-wohlstand-fuer-alle-wissen-fuer-alle-voraus_id_7994644.html)
+- **Ansatz:** [Informelles Lernen](https://de.wikipedia.org/wiki/Informelles_Lernen) auf allen gesellschaftlichen Ebenen fördern
 
 ---
 
-# Was ist lernOS?
+# Lernen
 
-- **Offenes System** für [Lebenslanges Lernen](https://wiki.cogneon.de/Lebenslanges_Lernen) und [Lernende Organisationen](https://wiki.cogneon.de/Lernende_Organisation)
-
-- **Brainware** ... keine Software!
-
-- **Verb** in Esperanto, ich/wir werden lernen (mi/ni lernos)
-
-- **Projekt** der [Cogneon Akademie](https://cogneon.de) mit Laufzeit 2016-2022
+<table><tr><td>Formelles Lernen</td><td>Informelles Lernen</td></tr><tr><td>![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/HNL_Wiki_Wiki_Bus.jpg/320px-HNL_Wiki_Wiki_Bus.jpg)</td><td>![](https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Cycling_Amsterdam_03.jpg/320px-Cycling_Amsterdam_03.jpg)</td></tr></table>
 
 ---
 
-# lernOS Quick-Start-Guide
+# Informelles Lernen
 
-<a href="https://cogneon.github.io/lernos/downloads/lernOS-Quick-Start-Guide-de-v03.pdf"><img src="https://raw.githubusercontent.com/cogneon/lernos/master/images/lernOS-Quick-Start-Guide-de-v03.png" width="50%" alt="lernOS Quick-Start-Guide"></a>
+1. Ist nicht institutionell organisiert
 
----
+2. Ist wenig strukturiert
 
-# lernOS Startpunkt wählen
+3. Kommt alltäglichen vor
 
-*lernOS kannst du für dich alleine, in deinen Teams oder deinen Organisationen starten*
+4. Wird von Lernenden selbst selbstgesteuert
 
-- Möchtest du als **Einzelperson** starten?
+5. Wird nicht pädagogisch begleitet
 
-- Wollt ihr die ganze **Organisation** einbinden?
+6. Beinhaltet Lernen aus Erfahrungen & Reflexion
 
-- Möchtet ihr als **Team** loslegen?
+7. Ist ein bewusster Prozess
 
----
+8. Hat Handlungsfähigkeit zum Ziel
 
-# lernOS für Dich
-
-*Die Kunst des selbstgesteuerten, lebenslangen Lernens kultivieren*
-
-- Lernen in **3-monatigen Sprints** mit **persönlichem Lernziel**
-
-- Selbstorganisiertes Lernen **alleine**, im **Lerntandem** (2 Personen) oder **Circle** (4-5)
-
-- 3 Lernpfade mit je **2h Aufwand/Woche**
-
-- **Methodische Bestandteile:** [Scrum](https://www.scrumguides.org/), [OKR](https://rework.withgoogle.com/guides/set-goals-with-okrs/steps/introduction/), [GTD](https://gettingthingsdone.com/) und [WOL](https://workingoutloud.com)
+9. Ist oft in einen sozialen Kontext eingebunden
 
 ---
 
-# lernOS 4U
+# Formell vs. Informell
 
-<a href="https://cogneon.github.io/lernos-for-you/de/1-3-Lebenslanges-Lernen-mit-lernOS/"><img src="https://cogneon.github.io/lernos-for-you/de/images/lernOS-Wheel-People.png" width="50%" alt="lernOS Wheel People"></a>
-
----
-
-# lernOS 4U
-
-<a href="https://cogneon.github.io/lernos-for-you/de/1-3-Lebenslanges-Lernen-mit-lernOS/"><img src="https://cogneon.github.io/lernos-for-you/de/images/lernOS-Wheel.png" width="50%" alt="lernOS Wheel"></a>
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e9/Ttp_samoore.gif" width="80%" alt="Quelle: https://en.wikipedia.org/w/index.php?title=Informal_learning&oldid=669320939">
 
 ---
 
-# lernOS 4U
+# lernOS Wheel
 
-<a href="https://cogneon.github.io/lernos-for-you/de/1-3-Lebenslanges-Lernen-mit-lernOS/"><img src="https://cogneon.github.io/lernos-for-you/de/images/lernOS-Skillset.png" width="50%" alt="lernOS Skillset"></a>
-
----
-
-# lernOS 4U
-
-<a href="https://cogneon.github.io/lernos-for-you/de/1-3-Lebenslanges-Lernen-mit-lernOS/"><img src="https://cogneon.github.io/lernos-for-you/de/images/lernOS-Sprint.png" width="50%" alt="lernOS Sprint"></a>
+<img src="https://github.com/cogneon/lernos-for-you/raw/master/de/src/images/lernOS-Wheel.png" width="80%" alt="">
 
 ---
 
-# lernOS 4U
+# Selbststeuerung des Lernens
 
-<a href="https://cogneon.github.io/lernos-for-you/de/1-3-Lebenslanges-Lernen-mit-lernOS/"><img src="https://cogneon.github.io/lernos-for-you/de/images/lernOS-Lernpfade.png" width="50%" alt="lernOS Lernpfade"></a>
-
----
-
-# lernOS 4U
-
-<a href="https://cogneon.github.io/lernos-for-you/de/1-3-Lebenslanges-Lernen-mit-lernOS/"><img src="https://cogneon.github.io/lernos-for-you/de/images/lernOS-for-You-Flow.png" width="50%" alt="lernOS Flow"></a>
+<img src="https://cogneon.github.io/lernos-for-you/de/images/lernOS-OKR-zyklus.png" width="100%" alt="">
 
 ---
 
-# lernOS für Organisationen
+# lernOS Sprints
 
-*Gemeinsam eine Lernende Organisation entwickeln*
-
-- Übergreifende **„Koalition des Lernens“** mit der [Lernenden Organisation](https://de.wikipedia.org/wiki/Lernende_Organisation) als [Nordstern](https://www.leanmagazin.de/lexikon/518-nordstern.html)
-
-- **Open Space Learning** Veranstaltung alle 3-6 Monate
-
-- **Lern-Sprints**, für organisationsweite Experimente und Projekte
-
-- Viele **freiwillige Helfer** ([„army of volunteers“](https://www.kotterinc.com/wp-content/uploads/2019/04/8-Steps-eBook-Kotter-2018.pdf))
+<img src="https://github.com/cogneon/lernos-for-you/raw/master/de/src/images/lernOS-Sprint.png" width="100%" alt="">
 
 ---
 
-# lernOS 4ORG
+# Lernpfade zum Einstieg
 
-<a href="https://cogneon.github.io/lernos-for-organizations/de/3-1-Ein-zeitgemaesses-Verstaendnis-von-Organisation/"><img src="https://cogneon.github.io/lernos-for-organizations/de/images/kotter-dual-operating-system.png" width="50%" alt="Dual Operating System"></a>
-
----
-
-# lernOS 4ORG
-
-<a href="https://cogneon.github.io/lernos-for-organizations/de/3-1-Ein-zeitgemaesses-Verstaendnis-von-Organisation/#organisationskultur"><img src="https://cogneon.github.io/lernos-for-organizations/de/images/schein-drei-ebenen-der-unternehmenskultur.png" width="50%" alt="Organisationskultur"></a>
+<img src="https://cogneon.github.io/lernos-for-you/de/images/lernOS-Lernpfade.png" width="100%" alt="">
 
 ---
 
-# lernOS 4ORG
+# lernOS Workplace
 
-<a href="https://cogneon.github.io/lernos-for-organizations/de/3-2-Veraenderung-von-Organisation/"><img src="https://cogneon.github.io/lernos-for-organizations/de/images/gleicher-formula-for-change.png" width="50%" alt="Gleicher's Formula for Change"></a>
-
----
-
-# lernOS 4ORG
-
-<a href="https://cogneon.github.io/lernos-for-organizations/de/3-4-Eine-Lernende-Organisation-kultivieren/"><img src="https://cogneon.github.io/lernos-for-organizations/de/images/open-space-learning.png" width="50%" alt="Open Space Learning"></a>
+<img src="https://simondueckert.github.io/presentations/saptf24/img/lernOS-Workplace.png" width="80%" alt="">
 
 ---
 
-# lernOS für Teams
+# Anwendungsbeispiele
 
-*Zusammenarbeit & Lernen im Team ermöglichen*
+- DATEV: [Learning Circle Experience](https://www.datev-magazin.de/archiv/learning-circle-experience-96796)
 
-- **Team-Entwicklung** durch 3-monatige Sprints im Team mit/ohne Lerncoach
+- Continental: [Learnify your AI Work!](https://www.elearning2null.de/2024/10/14/learnify-your-ai-work-resuemee-einer-lernreise-fuer-ki/)
 
-- [Action Learning](https://de.wikipedia.org/wiki/Action_Learning) z.B. als Teil der Team-Regeltermine
+- SAP: [Learning Circle Experience](https://community.sap.com/t5/enterprise-resource-planning-blogs-by-sap/learning-circle-experience-zu-prozessmodellierung-digitaler-zusammenarbeit/ba-p/13524123)
 
-- **Themen** z.B. Kommunikation, Dokumentation, Ablage, Office 365 uvm.
-
-- Erscheint **2021**
+- Community: [lernOS KI MOOC](https://loscon.lernos.org/de/kimooc24/) (Massive Open Online Course)
 
 ---
 
-# lernOS Toolbox
+# lernOS Links
 
-*Bewährte Methoden und Tools für den guten Umgang mit Wissen*
+- Website: [lernos.org](https://lernos.org/)
 
-- **Dauer:** 1 Sprint (=3 Monate) bei 2h Aufwand/ Woche
+- Mastodon: [@lern_os](https://colearn.social/@lernos) (Hashtag: #lernos)
 
-- **Lerngruppe:** Lernen alleine, im Lerntandem oder im Circle (4-5)
+- Linkedin: [Seite lernOS](https://www.linkedin.com/showcase/lern-os/) (Hashtag: #lernos)
 
-- **Beispiele:** [Barcamp](https://cogneon.github.io/lernos-barcamp/de/), [Community Management](https://cogneon.github.io/lernos-cmgmt/de/), [Expert Debriefing](https://cogneon.github.io/lernos-expert-debriefing/de/), [Podcasting](https://cogneon.github.io/lernos-podcasting/de/), [Prozessmodellierung](https://github.com/cogneon/lernos-cmgmt), [Sketchnoting](https://cogneon.github.io/lernos-sketchnoting/de/)
+- Community: [CONNECT](https://community.cogneon.de/) (24/7)
 
----
+- Event: [lernOS Convention](https://wiki.cogneon.de/loscon) (jährlich)
 
-# lernOS Infos
-
-- **Webseite:** [lernos.org](https://lernos.org/)
-
-- **Twitter:** [@lern_os](https://twitter.com/lern_os)
-
-- **Community:** [community.cogneon.de](https://community.cogneon.de/)
-
-- **GitHub:** [github.com/cogneon](https://github.com/cogneon)
-
----
-
-# Stop Reading, Start Doing!
-
-*Es gibt nichts Gutes, außer man tut es!*
-
-- Wähle Leitfaden / Lernpfad
-
-- Suche Mitstreiter in Team/ Organisation oder für Tandem/Circle ([Circlefinder](https://community.cogneon.de/c/lernos/lernos-circlefinder/))
-
-- Plane den Termin für den Start mit Woche 0 ein
-
-- lOS geht's!
+- GitHub: [github.com/cogneon](https://github.com/cogneon)
 
 ---
 

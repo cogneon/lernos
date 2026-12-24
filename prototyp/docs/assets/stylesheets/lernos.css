@@ -332,3 +332,9 @@ body:has(.lo-page) .md-main { display: none; }
 /* Podcast */
 .lo-podcast__bild { width: 100%; border-radius: var(--lo-radius); box-shadow: var(--lo-shadow); display: block; }
 .lo-podcast__abo { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin: 1rem 0; font-size: .72rem; }
+
+.lo-intro__grid { display: grid; grid-template-columns: 1fr; gap: 2rem; align-items: center; }
+@media screen and (min-width: 60em) { .lo-intro__grid { grid-template-columns: 2fr 1fr; gap: 3rem; } }
+.lo-intro__inner { max-width: none; }
+.lo-intro__bild { margin: 0; }
+.lo-intro__bild img { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: contain; display: block; border-radius: var(--lo-radius); }

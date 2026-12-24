@@ -32,12 +32,18 @@
   </section>
 
   <section class="lo-section lo-intro" id="was-ist-lernos">
-    <div class="lo-wrap lo-intro__inner">
-      <p class="lo-lead">{{ m.intro }}</p>
-      <div class="lo-actions">
-        <a class="lo-button" href="{{ 'de-slides/' | url }}">lernOS Präsentation</a>
-        <a class="lo-button lo-button--sekundaer" href="{{ 'images/lernOS-Quick-Start-Guide-de-v03.pdf' | url }}" target="_blank" rel="noopener">Quick Start Guide</a>
+    <div class="lo-wrap lo-intro__grid">
+      <div class="lo-stack">
+        <h2 class="lo-h2">Über lernOS</h2>
+        <p class="lo-lead">{{ m.intro }}</p>
+        <div class="lo-actions">
+          <a class="lo-button" href="{{ 'de-slides/' | url }}">lernOS Präsentation</a>
+          <a class="lo-button lo-button--sekundaer" href="{{ 'images/lernOS-Quick-Start-Guide-de-v03.pdf' | url }}" target="_blank" rel="noopener">Quick Start Guide</a>
+        </div>
       </div>
+      <figure class="lo-intro__bild">
+        <img src="{{ 'assets/images/lernos_in_a_nutshell.png' | url }}" alt="lernOS in a Nutshell">
+      </figure>
     </div>
   </section>
 

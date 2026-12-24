@@ -3,136 +3,146 @@ theme: default
 title: "lernOS in a Nutshell (EN)"
 info: |
   lernOS Präsentation (EN)
-class: text-center
 highlighter: shiki
 transition: slide-left
 mdc: true
-colorSchema: light
+colorSchema: dark
 ---
 
-# lernOS
+![lernOS](./images/lernOS-logo-white.svg)
 
-*Keep Calm & Learn On*
+---
+
+# Why [Creative Commons](https://creativecommons.org/)?
+
+<small>Societies that devote more energy to the exploitation of existing knowledge and information or to securing intellectual property rights than to the framework conditions that favor the production of new knowledge are in a downward economic, scientific, political, cultural and social trend.</small>
+
+**Prof. Rainer Kuhlen**
 
 ---
 
 # Why lernOS?
 
-- **Constant change** and our **future well-being** require **continuous learning**.
+- **Driver 1:** More and more [change](https://en.wikipedia.org/wiki/Volatility,_uncertainty,_complexity_and_ambiguity) in all aspects of life
 
-- **Lifelong learning** as well as **learning in teams** and **organizations** ensures a **good future** for all of us.
+- **Driver 2:** Changes in the working environment through [automation](https://en.wikipedia.org/wiki/Automation)
 
-- lernOS offers **freely and [openly](https://opendefinition.org/od/2.1/en/) available guidelines** that promote **self-directed learning** at all levels.
+- **Driver 3:** [Demographic change](https://en.wikipedia.org/wiki/Demography) and [labour shortage](https://en.wikipedia.org/wiki/Shortage#Labour_shortage) of skilled workers
 
----
-
-# What is lernOS?
-
-- **Open System** for [Lifelong Learing](https://en.wikipedia.org/wiki/Lifelong_learning) and [Learning Organizations](https://en.wikipedia.org/wiki/Learning_organization)
-
-- **Brainware** ... not Software!
-
-- **Verb** in Esperanto, I/we will learn (mi/ni lernos)
-
-- **Project** of the [Cogneon Academy](https://cogneon.de) with duration 2016-2022
+- **Approach:** Promotion of [informal learning](https://en.wikipedia.org/wiki/Informal_learning) at all levels of society
 
 ---
 
-# lernOS Quick-Start-Guide
+# Learning
 
-<a href="https://cogneon.github.io/lernos/downloads/lernOS-Quick-Start-Guide-en-v03.pdf"><img src="https://raw.githubusercontent.com/cogneon/lernos/master/images/lernOS-Quick-Start-Guide-en-v03.png" width="50%" alt="lernOS Quick-Start-Guide"></a>
-
----
-
-# Select lernOS starting point
-
-*You can start with lernOS for yourself, in your Team or your Organization*
-
-- Do you want to start as **individual**?
-
-- Do you want to include the whole **organisation**?
-
-- Do you want to start as **team**?
+<table><tr><td>Formal Learning</td><td>Informal Learning</td></tr><tr><td>![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/HNL_Wiki_Wiki_Bus.jpg/320px-HNL_Wiki_Wiki_Bus.jpg)</td><td>![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Cycling_Amsterdam.jpg/320px-Cycling_Amsterdam.jpg)</td></tr></table>
 
 ---
 
-# lernOS for You
+# Informal Learning
 
-*Cultivate the art of self-directed lifelong learning*
+1. Is not institutionally organized
 
-- Learning in **3-months sprints** with **personal learning goals**
+2. Has little structured
 
-- Selforganized learning **alone**, in a **learning tandem** or in a **circle** (4-5)
+3. Occurs everyday
 
-- 3 learning paths with **2h time/week** necessary
+4. Is self-directed by learners
 
-- **Methodological elements**: [Scrum](https://www.scrumguides.org/), [OKR](https://rework.withgoogle.com/guides/set-goals-with-okrs/steps/introduction/), [GTD](https://gettingthingsdone.com/) und [WOL](https://workingoutloud.com).
+5. Is not accompanied pedagogically
 
----
+6. Includes learning from experience & reflection
 
-# lernOS for Organizations
+7. Is a conscious process
 
-*Develop a Learning Organization together*
+8. Has capacity to act as its goal
 
-- Comprehensive **„Learning Coalition“** with the [Learning Organization](https://en.wikipedia.org/wiki/Learning_organization) as [true north](http://artoflean.com/index.php/2011/11/02/toyotas-true-north-concept/)
-
-- **Open Space Learning** event every 3-6 month
-
-- **Learning sprints** for experiments and projects
-
-- A lot of **voluntary helpers**(„army of volunteers“)
+9. Is often embedded in a social context
 
 ---
 
-# lernOS for Teams
+# Formal vs. Informal
 
-*Enable collaboration & learning in teams*
-
-- **Team development** with 3-month sprints with or without learning coach
-
-- [Action learning](https://en.wikipedia.org/wiki/Action_learning) e.g. as part of team jour fixes
-
-- **Topics** e.g. communication, documentation, filing, Office 365 etc.
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e9/Ttp_samoore.gif" width="80%" alt="Quelle: https://en.wikipedia.org/w/index.php?title=Informal_learning&oldid=669320939">
 
 ---
 
-# lernOS Toolbox
+# Google’s [Innovative Mindset](https://www.forbes.com/sites/quentinhardy/2011/07/16/googles-innovation-and-everyones/)
 
-*Proven methoden and tools for good handling of knowledge*
+<small>Google proved that you could **systematize innovation** and create an environment where you could **ask why** things are the way they are, and **wonder if** they can be done in a different way - where you **look outside** your own field for an idea.</small>
 
-- **Duration:** 1 sprint (=3 month) with 2h effort/ week
+<small>Early on we put in a **system of mechanisms for innovating**, the so-called **70/20/10 system**. This was a principle that everyone should spend **70%** of their time on their **core job**, **20%** as part of **another team**, and **10%** on something **blue sky**.</small>
 
-- **Learning group:** learning allon, in tandems or circles (4-5)
+<small>The critical issue is to build the **habits of mind**, from the executive suite to the shop floor, that encourage an **innovative mindset,
+living in a world of continuous questioning and re-learning**.</small>
 
-- **Examples:** Sketchnoting, Podcasting, Expert Debriefing, Community Management
-
----
-
-# lernOS Infos
-
-- **Website:** [lernos.org](https://lernos.org/)
-
-- **Twitter:** [@lern_os](https://twitter.com/lern_os)
-
-- **Community:** [community.cogneon.de](https://community.cogneon.de/)
-
-- **GitHub:** [github.com/cogneon](https://github.com/cogneon)
+*<small>[Eric Schmidt](https://en.wikipedia.org/wiki/Eric_Schmidt) - Ex-CEO of Google</small>*
 
 ---
 
-# Stop Reading, Start Doing!
+# lernOS Wheel
 
-*There is nothing good, unless you do it!*
+<img src="https://transfer.cogneon.de/lernos/lernOS-Wheel.png" width="100%" alt="">
 
-- Choose guide / learning path
+---
 
-- Look for fellows in your team / organization or for a tandem/circle ([Circlefinder](https://community.cogneon.de/c/lernos/lernos-circlefinder/))
+# Self-directed Learning
 
-- Plan the date for the start in week 0.
+<img src="https://cogneon.github.io/lernos-for-you/de/images/lernOS-OKR-zyklus.png" width="100%" alt="">
 
-- Let‘s start!
+---
+
+# lernOS Sprints
+
+<img src="https://transfer.cogneon.de/lernos/lernOS-Sprint.png" width="100%" alt="">
+
+---
+
+# Self-directed Learning
+
+<img src="https://cogneon.github.io/lernos-for-you/de/images/lernOS-Lernpfade.png" width="100%" alt="">
+
+---
+
+# lernOS Canvas
+
+<img src="https://transfer.cogneon.de/lernos/lernOS-Canvas-for-You-de.png" width="80%" alt="">
+
+---
+
+# lernOS Workplace
+
+<img src="https://cogneon.github.io/lernos-for-you/de/images/lernOS-Workplace.png" width="80%" alt="">
+
+---
+
+# Lifelong Learning
+
+<img src="https://transfer.cogneon.de/lernos/lll-mit-lernos.png" width="100%" alt="">
+
+---
+
+# lernOS Links
+
+- Website: [lernos.org](https://lernos.org/)
+
+- Twitter: [@lern_os](https://twitter.com/lern_os)
+
+- Twitter Community: [LearningMindset](https://twitter.com/i/communities/1494430902381944836)
+
+- Community: [community.cogneon.de](https://community.cogneon.de/)
+
+- Conference: [lernOS Convention](https://cogneon.de/loscon22) (5./6. Juli 2022)
+
+- GitHub: [github.com/cogneon](https://github.com/cogneon)
 
 ---
 
 # KEEP CALM &
  LEARN ON
+
+---
+
+# Contact
+
+<table><tr><td><a href="https://www.linkedin.com/in/simondueckert/" target="_blank"><img src="https://transfer.cogneon.de/lernos/simon-dueckert.jpg" width="60%" alt=""></a></td><td>![](https://transfer.cogneon.de/lernos/qr-vcard-simondueckert.png)</td></tr></table>
