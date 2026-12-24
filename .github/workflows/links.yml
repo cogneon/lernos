@@ -35,6 +35,7 @@ jobs:
         run: |
           python scripts/build_events.py
           python scripts/build_blog.py
+          python scripts/build_podcast.py
       - run: zensical build
       - name: Links prüfen
         run: python scripts/check_links.py --extern --report-only

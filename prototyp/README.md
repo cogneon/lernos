@@ -68,3 +68,13 @@ In `docs/assets/javascripts/hero.js` stehen oben im Objekt `CONFIG` die Stellsch
 - `moveSpeed` / `rotationSpeed`: Tempo
 
 Einfach Werte ändern und `zensical serve` neu laden.
+
+## Podcast
+
+Der Abschnitt „lernOS on Air“ auf der Startseite wird aus dem Podcast-Feed erzeugt:
+
+```bash
+python3 scripts/build_podcast.py
+```
+
+Konfiguration in `inhalte/podcast.yml` (Feed, Titel, Text, Anzahl, Plattformen).

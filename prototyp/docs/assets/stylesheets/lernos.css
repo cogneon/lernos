@@ -328,3 +328,7 @@ body:has(.lo-page) .md-main { display: none; }
 .lo-archiv .lo-liste a { flex-direction: row; align-items: baseline; gap: 1rem; }
 .lo-archiv .lo-liste__meta { min-width: 4.5rem; }
 @media (prefers-reduced-motion: reduce) { .lo-blog-card { transition: none; } .lo-blog-card:hover { transform: none; } }
+
+/* Podcast */
+.lo-podcast__bild { width: 100%; border-radius: var(--lo-radius); box-shadow: var(--lo-shadow); display: block; }
+.lo-podcast__abo { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin: 1rem 0; font-size: .72rem; }

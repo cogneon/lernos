@@ -50,6 +50,7 @@ jobs:
         run: |
           python scripts/build_events.py
           python scripts/build_blog.py
+          python scripts/build_podcast.py
       - name: Website bauen
         run: zensical build
       - name: Linkprüfung (interne Links)
