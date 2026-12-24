@@ -143,4 +143,4 @@ colorSchema: dark
 
 ---
 
-<h1 class="lo-title-h1">KEEP CALM &amp;<br> LEARN ON</h1>
+<div class="lo-keep-calm"><h1>KEEP CALM &amp;<br> LEARN ON</h1></div>

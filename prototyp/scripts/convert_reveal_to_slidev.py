@@ -106,7 +106,7 @@ def convert(lang: str, title: str):
             text = re.sub(r"^#\s*", "", slides[-1]).replace("\n", " ")
             text = re.sub(r"\s+", " ", text).strip()
             text = text.replace("&", "&amp;").replace(" &amp; ", " &amp;<br>")
-            slides[-1] = '<h1 class="lo-title-h1">' + text + '</h1>'
+            slides[-1] = '<div class="lo-keep-calm"><h1>' + text + '</h1></div>'
         slides = [x.replace("https://colearn.social/@lernos", "https://mastodon.social/@lernos").replace("@lern_os", "@lernos") for x in slides]
     front = f'''---
 theme: default
