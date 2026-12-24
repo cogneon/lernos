@@ -9,7 +9,7 @@ name: Veröffentlichen
 
 on:
   push:
-    branches: [master]
+    branches: [main]
   # GitHub startet geplante Läufe oft Stunden zu spät oder lässt sie aus,
   # deshalb mehrere über den Tag verteilt (Zeiten UTC).
   schedule:
