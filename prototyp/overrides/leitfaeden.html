@@ -8,7 +8,6 @@
 {% set entstehen = config.extra.leitfaeden_entstehen | d([]) %}
 {% set meta = config.extra.leitfaeden_meta | d({}) %}
 {% set bereiche = [
-  {"titel": "Neu und aktualisiert", "tag": "Neu"},
   {"titel": "lernOS Core", "tag": "Core"},
   {"titel": "lernOS Toolbox", "tag": "Toolbox"}
 ] %}
@@ -28,10 +27,23 @@
       <div class="lo-headline">
         <h2 class="lo-h2 lo-h2--klein">{{ bereich.titel }}</h2>
       </div>
-      <div class="lo-raster">
+      {% if bereich.tag == "Toolbox" %}
+      <div class="lo-sort" data-sort-controls="toolbox">
+        <label class="lo-sort__label" for="lo-sort-key">Sortieren nach</label>
+        <select id="lo-sort-key" class="lo-sort__select">
+          <option value="title">Alphabet A-Z</option>
+          <option value="date">Letzte Änderung</option>
+          <option value="languages">Sprachen</option>
+          <option value="stars">Bewertung</option>
+        </select>
+        <button type="button" class="lo-sort__dir" id="lo-sort-dir" data-dir="asc" aria-label="Sortierrichtung umschalten">Aufsteigend ↑</button>
+      </div>
+      {% endif %}
+      <div class="lo-raster"{% if bereich.tag == "Toolbox" %} data-sortable="toolbox"{% endif %}>
         {% for g in guides %}
           {% if bereich.tag in g.tags %}
-          <div class="lo-guide">
+          {% set gm = meta[g.slug] | d({}) %}
+          <div class="lo-guide" data-sort-title="{{ g.titel | e }}" data-sort-date="{{ gm.last_change | d('') }}" data-sort-languages="{{ (gm.languages | d([])) | join(',') }}" data-sort-stars="{{ gm.stars | d(0) }}">
             <a class="lo-guide__link" href="{{ g.link }}"{% if '://' in g.link %} target="_blank" rel="noopener"{% endif %}>
               <span class="lo-guide__cover">
                 <img src="{{ g.cover | url }}" alt="" loading="lazy">
@@ -40,7 +52,6 @@
               <span class="lo-guide__body">
                 <span class="lo-guide__title">{{ g.titel }}</span>
                 <span class="lo-guide__desc">{{ g.beschreibung }}</span>
-                {% set gm = meta[g.slug] | d({}) %}
                 <span class="lo-guide__meta">
                   {% if gm.last_change %}<span class="lo-guide__meta-line">Stand: {{ gm.last_change }}</span>{% endif %}
                   {% if gm.languages %}<span class="lo-guide__meta-line">Sprachen: {{ gm.languages | join(", ") | upper }}</span>{% endif %}

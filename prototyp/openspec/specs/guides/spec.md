@@ -7,11 +7,18 @@ Die Website präsentiert alle lernOS Leitfäden in einem zentralen Katalog und z
 ## Requirements
 
 ### Requirement: Leitfaden-Katalog
-Der Katalog unter `/leitfaeden/` SHALL die Bereiche "Neu und aktualisiert", "lernOS Core", "lernOS Toolbox", "Leitfäden im Entstehen" und einen CTA zum Erstellen eigener Leitfäden enthalten. Die Toolbox MUST alle 18 Leitfäden der bisherigen Übersicht aufführen.
+Der Katalog unter `/leitfaeden/` SHALL die Bereiche "lernOS Core", "lernOS Toolbox", "Leitfäden im Entstehen" und einen CTA zum Erstellen eigener Leitfäden enthalten. Ein separater Bereich "Neu und aktualisiert" entfällt. Die Toolbox MUST alle 18 Leitfäden der bisherigen Übersicht aufführen.
 
 #### Scenario: Katalog öffnen
 - **WHEN** `/leitfaeden/` aufgerufen wird
 - **THEN** erscheinen alle Leitfäden im Raster ohne horizontales Scrollen und die Karten verlinken direkt auf die jeweilige Leitfadenseite in einem neuen Tab.
+
+### Requirement: Sortierbare Toolbox
+Die lernOS Toolbox MUST sich in der Oberfläche nach Alphabet A-Z, letzter Änderung, Sprachen und Bewertung (GitHub-Sterne) sortieren lassen; die Sortierrichtung MUST jeweils auf- oder absteigend wählbar sein.
+
+#### Scenario: Toolbox sortieren
+- **WHEN** eine Sortierkriterium oder die Sortierrichtung geändert wird
+- **THEN** ordnet die Seite die Toolbox-Karten entsprechend neu an, ohne die Seite neu zu laden.
 
 ### Requirement: Katalogdaten
 Die Katalogdaten MUST aus `_data/leitfaeden.yml` stammen. Jeder Eintrag enthält mindestens Titel, Slug, Beschreibung, Cover, Datum, Sprachen, Formate, Status, Tags und Link. Optionale Felder sind `maintainer` (Liste aus `github` und optional `name`) sowie `neu`.
