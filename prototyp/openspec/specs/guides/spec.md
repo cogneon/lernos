@@ -14,7 +14,7 @@ Der Katalog unter `/leitfaeden/` SHALL die Bereiche "lernOS Core", "lernOS Toolb
 - **THEN** erscheinen alle Leitfäden im Raster ohne horizontales Scrollen und die Karten verlinken direkt auf die jeweilige Leitfadenseite in einem neuen Tab.
 
 ### Requirement: Sortierbare Toolbox
-Die lernOS Toolbox MUST sich in der Oberfläche nach Alphabet A-Z, letzter Änderung, Sprachen und Bewertung (GitHub-Sterne) sortieren lassen; die Sortierrichtung MUST jeweils auf- oder absteigend wählbar sein.
+Die lernOS Toolbox MUST sich in der Oberfläche nach Alphabet A-Z, letzter Änderung und Bewertung (GitHub-Sterne) sortieren lassen; die Sortierrichtung MUST jeweils auf- oder absteigend wählbar sein. Standardwerte: Alphabet A-Z aufsteigend, letzte Änderung mit neuestem Datum zuerst, Bewertung mit bester Bewertung zuerst. Sprachen MÜSSEN über Checkboxen (de, en, weitere vorhandene) filterbar sein.
 
 #### Scenario: Toolbox sortieren
 - **WHEN** eine Sortierkriterium oder die Sortierrichtung geändert wird

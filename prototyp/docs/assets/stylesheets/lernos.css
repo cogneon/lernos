@@ -354,3 +354,7 @@ body:has(.lo-page) .md-main { display: none; }
 .lo-sort__select { appearance: none; border: 1px solid var(--lo-line); border-radius: 999px; background: var(--lo-card); color: var(--lo-ink); padding: .45rem 2rem .45rem .85rem; font: inherit; font-size: .75rem; cursor: pointer; background-image: linear-gradient(45deg, transparent 50%, var(--lo-muted) 50%), linear-gradient(135deg, var(--lo-muted) 50%, transparent 50%); background-position: calc(100% - 15px) 50%, calc(100% - 10px) 50%; background-size: 5px 5px, 5px 5px; background-repeat: no-repeat; }
 .lo-sort__dir { border: 1px solid var(--lo-line); border-radius: 999px; background: var(--lo-card); color: var(--lo-ink); padding: .45rem .85rem; font: inherit; font-size: .72rem; font-weight: 650; cursor: pointer; }
 .lo-sort__dir:hover, .lo-sort__select:hover { border-color: var(--lo-orange); }
+
+.lo-langfilter { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; }
+.lo-langfilter__item { display: inline-flex; align-items: center; gap: .3rem; padding: .32rem .65rem; border: 1px solid var(--lo-line); border-radius: 999px; background: var(--lo-card); color: var(--lo-ink); font-size: .68rem; font-weight: 700; cursor: pointer; }
+.lo-langfilter__item input { accent-color: var(--lo-orange); margin: 0; }

@@ -99,6 +99,9 @@
   - Toolbox
   - Neu
   link: https://cogneon.github.io/lernos-sustainability/de/
+  maintainer:
+  - github: antjeholst
+    name: Antje Holst
 - titel: lernOS Barcamp
   slug: lernos-barcamp
   beschreibung: Ein Barcamp planen und durchführen - offen, partizipativ und mit viel Raum für Austausch.
@@ -128,6 +131,9 @@
   tags:
   - Toolbox
   link: https://cogneon.github.io/lernos-sketchnoting/de/
+  maintainer:
+  - github: karldamke
+    name: Karl Damke
 - titel: lernOS Achtsamkeit
   slug: lernos-achtsamkeit
   beschreibung: Achtsamkeit im Alltag üben und mit kleinen Übungen Gelassenheit und Fokus stärken.
@@ -141,6 +147,9 @@
   tags:
   - Toolbox
   link: https://cogneon.github.io/lernos-achtsamkeit/de/
+  maintainer:
+  - github: hardylaur
+    name: Harald Lauritsch
 - titel: lernOS Change Management
   slug: lernos-change-management
   beschreibung: Veränderungen in Organisationen verstehen und aktiv gestalten – mit Methoden und Austausch.
@@ -154,6 +163,11 @@
   tags:
   - Toolbox
   link: https://cogneon.github.io/lernos-change-management/de/
+  maintainer:
+  - github: ThomasJenewein
+    name: Thomas Jenewein
+  - github: seyde-ui
+    name: Seyde Sosnovski
 - titel: lernOS Community Management
   slug: lernos-community-management
   beschreibung: Communities aufbauen, pflegen und lebendig halten – von der ersten Idee bis zum nachhaltigen Betrieb.
@@ -167,6 +181,11 @@
   tags:
   - Toolbox
   link: https://cogneon.github.io/lernos-cmgmt/de/
+  maintainer:
+  - github: achim-brueck
+    name: Achim Brueck
+  - github: hardylaur
+    name: Harald Lauritsch
 - titel: lernOS Content Curation
   slug: lernos-content-curation
   beschreibung: Wissen finden, auswählen, aufbereiten und teilen – kuratiert statt überflutet.
@@ -180,6 +199,11 @@
   tags:
   - Toolbox
   link: https://cogneon.github.io/lernos-content-curation/de/
+  maintainer:
+  - github: maki-amw
+    name: Marcel Kirchner
+  - github: stefandiepolder
+    name: Stefan Diepolder
 - titel: lernOS Digitale Zusammenarbeit
   slug: lernos-digitale-zusammenarbeit
   beschreibung: Tools und Praktiken für produktive, menschliche Zusammenarbeit in digitalen Teams.
@@ -193,6 +217,9 @@
   tags:
   - Toolbox
   link: https://cogneon.github.io/lernos-digitale-zusammenarbeit/de/
+  maintainer:
+  - github: Magnus-Rode
+    name: Magnus Rode
 - titel: lernOS Digitales Ökosystem
   slug: lernos-digitales-oekosystem
   beschreibung: Das eigene digitale Arbeits- und Lernumfeld bewusst gestalten und miteinander verbinden.
@@ -206,6 +233,9 @@
   tags:
   - Toolbox
   link: https://cogneon.github.io/lernos-digitales-oekosystem/de/
+  maintainer:
+  - github: ChristianWKaiser
+    name: Christian Kaiser
 - titel: lernOS Diversity & Inclusion
   slug: lernos-diversity
   beschreibung: Vielfalt wertschätzen und inklusive Lern- und Arbeitsräume schaffen.
@@ -219,6 +249,9 @@
   tags:
   - Toolbox
   link: https://cogneon.github.io/lernos-diversity/de/
+  maintainer:
+  - github: ventojna
+    name: Jonas
 - titel: lernOS ePortfolio
   slug: lernos-eportfolio
   beschreibung: Lernerfahrungen dokumentieren, reflektieren und mit einem ePortfolio sichtbar machen.
@@ -232,6 +265,9 @@
   tags:
   - Toolbox
   link: https://cogneon.github.io/lernos-eportfolio/de/
+  maintainer:
+  - github: maki-amw
+    name: Marcel Kirchner
 - titel: lernOS Leadership
   slug: lernos-leadership
   beschreibung: 'Führung in einer lernenden Organisation: Haltung, Werkzeuge und Peer-Austausch.'
@@ -245,6 +281,9 @@
   tags:
   - Toolbox
   link: https://cogneon.github.io/lernos-leadership/de/
+  maintainer:
+  - github: felixharling
+    name: Felix Harling
 - titel: lernOS Probleme strukturiert lösen
   slug: lernos-problem-solving
   beschreibung: Probleme systematisch analysieren, Lösungswege entwickeln und gemeinsam umsetzen.
@@ -258,6 +297,9 @@
   tags:
   - Toolbox
   link: https://cogneon.github.io/lernos-problem-solving/de/
+  maintainer:
+  - github: bertvaneub
+    name: Jan Bretschneider
 - titel: lernOS Prozessmodellierung
   slug: lernos-prozessmodellierung
   beschreibung: Prozesse sichtbar machen, verstehen und gemeinsam verbessern.
@@ -271,6 +313,9 @@
   tags:
   - Toolbox
   link: https://cogneon.github.io/lernos-prozessmodellierung/de/
+  maintainer:
+  - github: ednaxelaesor
+    name: Alexander Rose
 - titel: lernOS Zettelkasten
   slug: lernos-zettelkasten
   beschreibung: Mit der Zettelkasten-Methode Wissen vernetzen und dauerhaft nutzbar machen.
@@ -284,3 +329,6 @@
   tags:
   - Toolbox
   link: https://cogneon.github.io/lernos-zettelkasten/de/
+  maintainer:
+  - github: saertna
+    name: Andreas Trebing

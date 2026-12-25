@@ -33,10 +33,11 @@
         <select id="lo-sort-key" class="lo-sort__select">
           <option value="title">Alphabet A-Z</option>
           <option value="date">Letzte Änderung</option>
-          <option value="languages">Sprachen</option>
           <option value="stars">Bewertung</option>
         </select>
         <button type="button" class="lo-sort__dir" id="lo-sort-dir" data-dir="asc" aria-label="Sortierrichtung umschalten">Aufsteigend ↑</button>
+        <span class="lo-sort__label">Sprachen</span>
+        <div id="lo-lang-filter" class="lo-langfilter" role="group" aria-label="Sprachen filtern"></div>
       </div>
       {% endif %}
       <div class="lo-raster"{% if bereich.tag == "Toolbox" %} data-sortable="toolbox"{% endif %}>
