@@ -51,6 +51,10 @@ jobs:
           python scripts/build_events.py
           python scripts/build_blog.py
           python scripts/build_podcast.py
+      - name: Leitfaden-Metadaten holen
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/build_guides.py
       - uses: actions/setup-node@v5
         with:
           node-version: "22"

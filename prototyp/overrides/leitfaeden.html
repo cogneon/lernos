@@ -6,6 +6,7 @@
 {% block hero %}
 {% set guides = config.extra.leitfaeden | d([]) %}
 {% set entstehen = config.extra.leitfaeden_entstehen | d([]) %}
+{% set meta = config.extra.leitfaeden_meta | d({}) %}
 {% set bereiche = [
   {"titel": "Neu und aktualisiert", "tag": "Neu"},
   {"titel": "lernOS Core", "tag": "Core"},
@@ -17,6 +18,7 @@
       <p class="lo-marke">lernOS Leitfäden</p>
       <h1 class="lo-h1">Finde deinen Lernpfad.</h1>
       <p class="lo-lead lo-muted">Kostenlose Leitfäden für selbstgesteuertes Lernen - allein, im Tandem oder im Learning Circle. Wähle einen Leitfaden, starte mit einer Kata und lerne in deinem Tempo.</p>
+      <p class="lo-actions"><a class="lo-button lo-button--sekundaer lo-button--klein" href="{{ 'leitfaeden/konformitaet/' | url }}">Konformitätsübersicht</a></p>
     </div>
   </section>
 
@@ -38,8 +40,12 @@
               <span class="lo-guide__body">
                 <span class="lo-guide__title">{{ g.titel }}</span>
                 <span class="lo-guide__desc">{{ g.beschreibung }}</span>
-                <span class="lo-guide__meta">{{ g.datum }} · {{ g.sprachen }} · {{ g.formate }}</span>
-                <span class="lo-status lo-status--{{ g.status }}">{{ g.status_text }}</span>
+                {% set gm = meta[g.slug] | d({}) %}
+                <span class="lo-guide__meta">
+                  {% if gm.last_change %}Stand {{ gm.last_change }}{% endif %}
+                  {% if gm.languages %} · {{ gm.languages | join(", ") | upper }}{% endif %}
+                  {% if gm.stars is defined %} · GitHub ★ {{ gm.stars }}{% endif %}
+                </span>
               </span>
             </a>
             {% if g.maintainer %}

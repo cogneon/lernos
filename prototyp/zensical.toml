@@ -18,7 +18,7 @@ nav = [
     "learning-circles.md",
     "faq.md",
   ] },
-  { "Leitfäden" = "leitfaeden.md" },
+  { "Leitfäden" = "leitfaeden/index.md" },
   { "Community" = [
     "community/index.md",
     "community/lernos-meetup.md",

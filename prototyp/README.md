@@ -99,3 +99,7 @@ Das erzeugt `docs/de-slides/` und `docs/en-slides/`; danach `zensical build` bzw
 - `openspec/specs/` – verbindliche Spezifikationen (Website, Leitfäden, Events, Inhalte, Chatbot, Betrieb)
 
 Nach Verhaltensänderungen zuerst die passende Spezifikation aktualisieren, dann implementieren.
+
+## Leitfaden-Metadaten
+
+`python3 scripts/build_guides.py` holt letzte Änderung, Sprachen und GitHub-Sterne der Leitfaden-Repos nach `_data/leitfaeden_meta.yml`. Die Konformitätsübersicht liegt unter `/leitfaeden/konformitaet/`.

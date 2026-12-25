@@ -1,0 +1,34 @@
+{#- Konformitätsübersicht lernOS Core v2. -#}
+{% extends "main.html" %}
+{% block tabs %}{% endblock %}
+{% block site_nav %}{% endblock %}
+{% block container %}{% endblock %}
+{% block hero %}
+{% set guides = config.extra.leitfaeden | d([]) %}
+<div class="lo-page">
+  <section class="lo-section lo-section--soft">
+    <div class="lo-wrap">
+      <nav class="lo-pfad"><a href="{{ 'leitfaeden/' | url }}">Leitfäden</a> <span aria-hidden="true">/</span> <span>Konformität</span></nav>
+      <p class="lo-marke">lernOS Core v2</p>
+      <h1 class="lo-h1">Konformität</h1>
+      <p class="lo-lead lo-muted">Welche lernOS Leitfäden erfüllen die Anforderungen des lernOS Core v2? Zwischenstufen sind ausdrücklich erlaubt; ein Leitfaden wird nie wegen fehlender Konformität von der Veröffentlichung ausgeschlossen.</p>
+      <p><a class="lo-button lo-button--sekundaer lo-button--klein" href="{{ 'leitfaeden/' | url }}">Zurück zum Katalog</a></p>
+    </div>
+  </section>
+  <section class="lo-section">
+    <div class="lo-wrap">
+      <div class="lo-raster">
+        {% for g in guides %}
+        <div class="lo-card lo-entsteht">
+          <span class="lo-card__icon">Leitfaden</span>
+          <span class="lo-card__title">{{ g.titel }}</span>
+          <span class="lo-status lo-status--{{ g.status }}">{{ g.status_text }}</span>
+          <span class="lo-card__text">{{ g.beschreibung }}</span>
+          <span><a class="lo-button lo-button--sekundaer lo-button--klein" href="{{ g.link }}" target="_blank" rel="noopener">Zum Leitfaden</a></span>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+</div>
+{% endblock %}

@@ -24,12 +24,26 @@ Die Katalogdaten MUST aus `_data/leitfaeden.yml` stammen. Jeder Eintrag enthält
 - **WHEN** eine Karte oder ein "Im Fokus"-Eintrag auf eine externe Leitfadenseite zeigt
 - **THEN** öffnet der Link ein neues Browserfenster bzw. einen neuen Tab.
 
+### Requirement: Metadaten auf Katalogkarten
+Die Katalogkarten MUST als Metadaten das Datum der letzten Änderung im Format `dd.mm.yyyy`, die im Repository verfügbaren Sprachen (`de`, `en`) und die Anzahl der GitHub-Sterne anzeigen. Einzelne Ausgabeformate (HTML, PDF, DOCX, EPUB, MD) und der Konformitätsstatus dürfen auf den Karten nicht erscheinen.
+
+#### Scenario: Karte anzeigen
+- **WHEN** eine Leitfaden-Karte im Katalog gerendert wird
+- **THEN** zeigt sie Stand, Sprachen und GitHub-Sterne, aber keine Formate und keinen Konformitätsstatus.
+
+### Requirement: Metadatenquelle
+`scripts/build_guides.py` MUST die Metadaten (letzter Commit, Verzeichnisse `de`/`en`, GitHub-Sterne) über die GitHub-API aus den verlinkten `cogneon/lernos-*`-Repositories holen und in `_data/leitfaeden_meta.yml` schreiben. Bei API-Fehlern MUST auf vorhandene Werte zurückgefallen werden, ohne den Build abzubrechen.
+
+#### Scenario: Metadaten aktualisieren
+- **WHEN** der Build läuft
+- **THEN** werden die Kartenmetadaten aus den aktuellen GitHub-Repositories erzeugt.
+
 ### Requirement: Konformität und Zwischenstufen
-Leitfäden SHALL einen Status `konform`, `teilweise` oder `offen` anzeigen können. Zwischenstufen MUST erlaubt sein; ein nicht vollständig konformer Leitfaden darf nicht an der Veröffentlichung gehindert werden. Die Anzeige basiert langfristig auf einem maschinenlesbaren Konformitätsbericht aus den Leitfaden-Repos.
+Leitfäden SHALL einen Status `konform`, `teilweise` oder `offen` führen können. Zwischenstufen MUST erlaubt sein; ein nicht vollständig konformer Leitfaden darf nicht an der Veröffentlichung gehindert werden. Die Konformitätsübersicht MUST auf einer eigenen Seite unter `/leitfaeden/konformitaet/` erscheinen und nicht in den Katalogkarten. Die Anzeige basiert langfristig auf einem maschinenlesbaren Konformitätsbericht aus den Leitfaden-Repos.
 
 #### Scenario: Teilweise konform
 - **WHEN** ein Leitfaden nur einen Teil der Kriterien erfüllt
-- **THEN** erscheint er im Katalog mit Status "teilweise konform" und bleibt vollständig verlinkt.
+- **THEN** erscheint er auf der Konformitätsseite mit Status "teilweise konform" und bleibt im Katalog vollständig verlinkt.
 
 ### Requirement: Metadaten
 Leitfaden-Metadaten MUST `title`, `subtitle`, `description`, `cover`, `published`, `updated`, `languages`, `formats`, `tags`, `team` und `conformity` abbilden können. Dauer in Wochen und Aufwand pro Woche sind keine Pflichtfelder; als Standard gilt maximal 2 Stunden pro Kata.
