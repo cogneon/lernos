@@ -1,0 +1,13 @@
+{
+  "name": "lernos-slides",
+  "private": true,
+  "scripts": {
+    "build:de": "slidev build de/slides.md --base /de-slides/ --out ../../docs/de-slides --router-mode hash",
+    "build:en": "slidev build en/slides.md --base /en-slides/ --out ../../docs/en-slides --router-mode hash",
+    "build": "npm run build:de && npm run build:en"
+  },
+  "dependencies": {
+    "@slidev/cli": "^52.18.0",
+    "@slidev/theme-default": "latest"
+  }
+}

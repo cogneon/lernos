@@ -1,0 +1,53 @@
+{#- Blog-Übersicht im Stil von cogneon.de: Kartenraster, Abo-Hinweis, Archiv. -#}
+{% extends "main.html" %}
+{% block container %}
+{% import "partials/blog-daten.html" as daten %}
+{% set blog = daten.blog %}
+<div class="md-content" data-md-component="content">
+  <div class="md-content__inner">
+    <header class="md-typeset">
+      <a id="__skip" tabindex="-1"></a>
+      <h1>lernOS Blog</h1>
+      <div class="lo-blog-abo">
+        <p><strong>So kannst du den lernOS Blog abonnieren, um nichts zu verpassen:</strong></p>
+        <p>Dem <strong>lernOS Blog</strong> kannst du mit dem <a href="{{ 'feed.xml' | url }}">RSS-Feed</a> folgen – wer keinen Feedreader hat, kann <a href="https://netnewswire.com/" target="_blank" rel="noopener">NetNewsWire</a> für iOS oder <a href="https://github.com/FredJul/Flym" target="_blank" rel="noopener">Flym</a> für Android probieren. Wir informieren außerdem über die <a href="https://www.linkedin.com/showcase/lern-os" target="_blank" rel="noopener">LinkedIn-Seite</a>, den <a href="https://www.linkedin.com/newsletters/lernos-news-7305595387040456705/" target="_blank" rel="noopener">LinkedIn-Newsletter</a> und unter <a href="https://mastodon.social/@lernos" target="_blank" rel="noopener">@lernos</a> auf <strong>Mastodon</strong>. Außerdem gibt es noch den <a href="https://podcasts.cogneon.io/@loa" target="_blank" rel="noopener">lernOS on Air Podcast</a> und die <a href="https://community.cogneon.de/c/lernos/73" target="_blank" rel="noopener">CONNECT Community</a> für Austausch und Diskussion.</p>
+      </div>
+    </header>
+
+    <section class="lo-blog-abschnitt">
+      <h2 class="lo-h2 lo-h2--klein">Neueste Beiträge</h2>
+      <ul class="lo-blog-karten">
+        {% for b in blog.neueste %}
+        <li>
+          <a class="lo-blog-card{% if b.bild %} lo-blog-card--bild{% endif %}" href="{{ b.url | url }}">
+            {% if b.bild %}
+              {% if '://' in b.bild %}<img src="{{ b.bild }}" alt="" loading="lazy">
+              {% else %}<img src="{{ b.bild | url }}" alt="" loading="lazy">{% endif %}
+            {% endif %}
+            <span class="lo-blog-card__vor">{{ b.datum }}{% if b.kategorie %} · {{ b.kategorie }}{% endif %}</span>
+            <span class="lo-blog-card__titel">{{ b.titel }}</span>
+            <span class="lo-blog-card__text">{{ b.auszug }}</span>
+          </a>
+        </li>
+        {% endfor %}
+      </ul>
+    </section>
+
+    <section class="lo-blog-abschnitt" id="archiv">
+      <h2 class="lo-h2 lo-h2--klein">Archiv</h2>
+      <div class="lo-archiv">
+        {% for j in blog.archiv %}
+        <details{% if loop.first %} open{% endif %}>
+          <summary><span class="lo-archiv__jahr">{{ j.jahr }}</span> <span class="lo-muted">{{ j.beitraege | length }} Beiträge</span></summary>
+          <ul class="lo-liste">
+            {% for b in j.beitraege %}
+            <li><a href="{{ b.url | url }}"><span class="lo-liste__meta">{{ b.datum }}</span><span class="lo-liste__titel">{{ b.titel }}</span></a></li>
+            {% endfor %}
+          </ul>
+        </details>
+        {% endfor %}
+      </div>
+    </section>
+  </div>
+</div>
+{% endblock %}

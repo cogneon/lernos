@@ -1,0 +1,56 @@
+{#- Einzelner Termin: docs/event/<slug>.md -> /event/<slug>/. -#}
+{% extends "main.html" %}
+{% block tabs %}{% endblock %}
+{% block site_nav %}{% endblock %}
+{% block container %}{% endblock %}
+{% block extrahead %}
+  {{ super() }}
+  {% import "partials/termine-daten.html" as td %}
+  {% if td.termine.schema[page.url] %}<script type="application/ld+json">{{ td.termine.schema[page.url] | tojson }}</script>{% endif %}
+{% endblock %}
+{% block hero %}
+{% import "partials/termine-daten.html" as daten %}
+{% set m = page.meta %}
+{% set anmeldung = daten.termine.anmeldung[page.url] if page.url in daten.termine.anmeldung else "" %}
+<div class="lo-page lo-terminseite">
+  <section class="lo-section lo-section--soft lo-events__kopf">
+    <div class="lo-wrap">
+      <nav class="lo-pfad" aria-label="Brotkrumen">
+        <a href="{{ 'events/' | url }}">Events</a>
+        {% for k in daten.termine.kategorien_je_termin[page.url] | d([]) %}<span aria-hidden="true">/</span> <a href="{{ ('events/kategorie/' ~ k[1] ~ '/') | url }}">{{ k[0] }}</a>{% endfor %}
+      </nav>
+      <div class="lo-zwei lo-terminseite__kopf">
+        <div class="lo-stack">
+          <p class="lo-marke">Termin</p>
+          <h1 class="lo-h1">{{ m.title }}</h1>
+          <p class="lo-lead lo-muted">{{ daten.termine.zeiten[page.url] | d(m.beginn, true) }}</p>
+          <p class="lo-tags">
+            {% if m.ort and m.ort.name %}<span class="lo-marke-inline">{{ m.ort.name }}{% if m.online %} und online{% endif %}</span>{% elif m.online %}<span class="lo-marke-inline">Online</span>{% endif %}
+            {% if m.save_the_date %}<span class="lo-marke-inline">Save the Date</span>{% endif %}
+            {% if m.kosten %}<span class="lo-marke-inline">{{ m.kosten }}</span>{% endif %}
+          </p>
+          <p class="lo-actions">
+            {% if anmeldung %}<a class="lo-button" href="{{ anmeldung }}">Jetzt anmelden</a>{% endif %}
+            {% if m.landing %}<a class="lo-button{% if anmeldung %} lo-button--hell{% endif %}" href="{{ m.landing | url }}">Zur Convention-Seite</a>{% endif %}
+          </p>
+          {% if m.save_the_date and not anmeldung %}<p class="lo-muted">Save the Date – die Anmeldung folgt.</p>{% endif %}
+        </div>
+        {% if m.bild %}<figure class="lo-leitfaden__cover"><img src="{{ m.bild | url }}" alt="{{ m.bild_alt | d('') }}"></figure>{% endif %}
+      </div>
+    </div>
+  </section>
+
+  <section class="lo-section">
+    <div class="lo-wrap lo-leitfaden__inhalt md-typeset">
+      <article>{{ page.content }}</article>
+      <dl class="lo-termin-daten">
+        <div><dt>Wann</dt><dd>{{ daten.termine.zeiten[page.url] | d(m.beginn, true) }}</dd></div>
+        {% if m.ort and m.ort.name %}<div><dt>Wo</dt><dd>{{ m.ort.name }}{% if m.ort.adresse %}<br>{{ m.ort.adresse }}{% endif %}{% if m.online %}<br>und online{% endif %}</dd></div>
+        {% elif m.online %}<div><dt>Wo</dt><dd>Online</dd></div>{% endif %}
+        {% if m.kosten %}<div><dt>Kosten</dt><dd>{{ m.kosten }}</dd></div>{% endif %}
+      </dl>
+      <p><a class="lo-link" href="{{ 'events/' | url }}">Alle Termine</a></p>
+    </div>
+  </section>
+</div>
+{% endblock %}

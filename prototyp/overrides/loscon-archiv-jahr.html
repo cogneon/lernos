@@ -1,0 +1,31 @@
+{#- Archivierte Landingpage eines loscon-Jahrgangs. -#}
+{% extends "main.html" %}
+{% block tabs %}{% endblock %}
+{% block site_nav %}{% endblock %}
+{% block container %}{% endblock %}
+{% block hero %}
+{% set m = page.meta %}
+<div class="lo-page">
+  <section class="lo-section lo-section--soft">
+    <div class="lo-wrap">
+      <nav class="lo-pfad"><a href="{{ 'loscon/archiv/' | url }}">Archiv</a> <span aria-hidden="true">/</span> <span>{{ m.jahr }}</span></nav>
+      <p class="lo-marke">{{ m.hashtag }} · Archiv</p>
+      <h1 class="lo-h1">{{ m.title }}</h1>
+      <p class="lo-lead lo-muted">{{ m.thema }}</p>
+      <p class="lo-lead">{{ m.beschreibung }}</p>
+      <p class="lo-actions">
+        <a class="lo-button" href="{{ m.wiki }}">Dokumentation im Wiki</a>
+        <a class="lo-link" href="{{ 'loscon/archiv/' | url }}">Zurück zum Archiv</a>
+      </p>
+    </div>
+  </section>
+  <section class="lo-section">
+    <div class="lo-wrap lo-leitfaden__daten">
+      <div><span class="lo-leitfaden__label">Jahr</span><span>{{ m.jahr }}</span></div>
+      <div><span class="lo-leitfaden__label">Thema</span><span>{{ m.thema }}</span></div>
+      <div><span class="lo-leitfaden__label">Datum</span><span>{{ m.datum }}</span></div>
+      <div><span class="lo-leitfaden__label">Ort</span><span>{{ m.ort }}</span></div>
+    </div>
+  </section>
+</div>
+{% endblock %}

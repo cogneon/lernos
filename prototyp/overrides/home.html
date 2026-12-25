@@ -1,0 +1,194 @@
+{#- Startseite: Inhalte aus Frontmatter (hero, zielgruppen, video) und _data. -#}
+{% extends "main.html" %}
+{% block tabs %}{% endblock %}
+{% block site_nav %}{% endblock %}
+{% block container %}{% endblock %}
+{% block hero %}
+{% set m = page.meta %}
+{% set fokus = config.extra.im_fokus | d([]) %}
+{% set aktuell = config.extra.aktuell | d({}) %}
+{% set blog = config.extra.blog_aktuell | d([]) %}
+{% import "partials/termine-daten.html" as termindaten %}
+{% set termine = termindaten.termine.kommend[:3] %}
+<div class="lo-page">
+
+  <section class="lo-hero">
+    <div class="lo-hero__bg" aria-hidden="true"><canvas id="lo-circles"></canvas></div>
+    <div class="lo-wrap lo-hero__inner">
+      <p class="lo-hero__eyebrow">lernOS Community</p>
+      <h1 class="lo-hero__claim">{% for wort in m.hero.claim %}{{ wort }}{% if not loop.last %}<br>{% endif %}{% endfor %}</h1>
+      <p class="lo-lead">{{ m.hero.text }}</p>
+      <p class="lo-hero__ebenen"><span>Persönlich</span><span>Team</span><span>Organisation</span></p>
+      <p class="lo-actions">
+        <a class="lo-button" href="{{ 'leitfaeden/' | url }}">Leitfaden finden</a>
+        <a class="lo-button lo-button--hell" href="#fuenf-minuten">In 5 Minuten verstehen</a>
+      </p>
+    </div>
+    <a class="lo-hero__weiter" href="#start" aria-label="Weiter">↓</a>
+    <button type="button" class="lo-hero__pause" aria-pressed="false" aria-label="Animation anhalten">
+      <svg class="lo-pause" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="2" width="3.5" height="12" fill="currentColor"/><rect x="9.5" y="2" width="3.5" height="12" fill="currentColor"/></svg>
+      <svg class="lo-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6z" fill="currentColor"/></svg>
+    </button>
+  </section>
+
+  <section class="lo-section lo-intro" id="was-ist-lernos">
+    <div class="lo-wrap lo-intro__grid">
+      <div class="lo-stack">
+        <h2 class="lo-h2">Über lernOS</h2>
+        <p class="lo-lead">{{ m.intro }}</p>
+        <div class="lo-actions">
+          <a class="lo-button" href="{{ 'de-slides/' | url }}">lernOS Präsentation</a>
+          <a class="lo-button lo-button--sekundaer" href="{{ 'images/lernOS-Quick-Start-Guide-de-v03.pdf' | url }}" target="_blank" rel="noopener">Quick Start Guide</a>
+        </div>
+      </div>
+      <figure class="lo-intro__bild">
+        <img src="{{ 'assets/images/lernos_in_a_nutshell.png' | url }}" alt="lernOS in a Nutshell">
+      </figure>
+    </div>
+  </section>
+
+  <section class="lo-section lo-section--soft" id="start">
+    <div class="lo-wrap">
+      <h2 class="lo-h2">Wo willst du starten?</h2>
+      <div class="lo-cards">
+        {% for z in m.zielgruppen %}
+        <a class="lo-card lo-card--link" href="{{ z.link | url }}">
+          <span class="lo-card__icon" aria-hidden="true">{{ z.icon }}</span>
+          <span class="lo-card__title">{{ z.titel }}</span>
+          <span class="lo-card__text">{{ z.text }}</span>
+          <span class="lo-card__more">{{ z.mehr }} →</span>
+        </a>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  {% if fokus %}
+  <section class="lo-section">
+    <div class="lo-wrap">
+      <div class="lo-headline">
+        <h2 class="lo-h2">Im Fokus</h2>
+        <span class="lo-muted">Was gerade wichtig ist</span>
+      </div>
+      <div class="lo-fokus">
+        {% for f in fokus %}
+        <a class="lo-fokus__item{% if loop.first %} lo-fokus__item--gross{% endif %}" href="{{ f.link if '://' in f.link else f.link | url }}"{% if '://' in f.link %} target="_blank" rel="noopener"{% endif %}>
+          <img src="{{ f.bild | url }}" alt="" loading="lazy">
+          <span class="lo-fokus__text">
+            <span class="lo-marke">{{ f.label }}</span>
+            <span class="lo-fokus__title">{{ f.titel }}</span>
+            <span class="lo-fokus__desc">{{ f.text }}</span>
+            <span class="lo-fokus__more">{{ f.link_text }} →</span>
+          </span>
+        </a>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+  {% endif %}
+
+  <section class="lo-section lo-section--soft" id="fuenf-minuten">
+    <div class="lo-wrap lo-zwei">
+      <div class="lo-stack">
+        <p class="lo-marke">Kurz erklärt</p>
+        <h2 class="lo-h2">lernOS in 5 Minuten verstehen</h2>
+        <p class="lo-lead lo-muted">Was lernOS ist, wie Learning Circles funktionieren und warum selbstgesteuertes Lernen so wirksam ist.</p>
+        <p><a class="lo-button lo-button--sekundaer" href="{{ 'about/' | url }}">Mehr über lernOS</a></p>
+      </div>
+      <div class="lo-video">
+        <iframe src="https://www.youtube-nocookie.com/embed/0Hi9myfpJEw?si=YEmG--x4_g36a26F" title="lernOS in 5 Minuten" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <section class="lo-section" id="aktuelles">
+    <div class="lo-wrap lo-zwei lo-zwei--oben">
+      {% if blog %}
+      <div>
+        <h2 class="lo-h2 lo-h2--klein">Aktuell im Blog</h2>
+        <ul class="lo-liste">
+          {% for b in blog %}
+          <li><a href="{{ b.url if '://' in b.url else b.url | url }}"><span class="lo-liste__meta">{{ b.datum }}</span><span class="lo-liste__titel">{{ b.titel }}</span></a></li>
+          {% endfor %}
+        </ul>
+        <p><a class="lo-button lo-button--sekundaer lo-button--klein" href="{{ 'blog/' | url }}">Alle Beiträge</a></p>
+      </div>
+      {% endif %}
+      {% if termine %}
+      <div>
+        <h2 class="lo-h2 lo-h2--klein">Termine</h2>
+        <ul class="lo-liste">
+          {% for t in termine %}
+          <li><a href="{{ t.url if '://' in t.url else t.url | url }}"><span class="lo-liste__meta">{{ t.zeitraum }}</span><span class="lo-liste__titel">{{ t.titel }}</span>{% if t.ort %}<span class="lo-liste__ort">{{ t.ort }}</span>{% endif %}</a></li>
+          {% endfor %}
+        </ul>
+        <p><a class="lo-button lo-button--sekundaer lo-button--klein" href="{{ 'events/' | url }}">Alle Events</a></p>
+      </div>
+      {% endif %}
+    </div>
+  </section>
+
+  {% import "partials/podcast-daten.html" as pd %}
+  {% if pd.podcast and pd.podcast.folgen %}
+  {% set pc = pd.podcast %}
+  <section class="lo-section" id="podcast">
+    <div class="lo-wrap lo-zwei lo-zwei--oben lo-podcast">
+      {% if pc.bild %}<img class="lo-podcast__bild" src="{{ pc.bild | url }}" alt="{{ pc.bild_alt }}" loading="lazy">{% endif %}
+      <div class="lo-stack">
+        <p class="lo-marke">Podcast</p>
+        <h2 class="lo-h2 lo-h2--klein">{{ pc.titel }}</h2>
+        <p class="lo-lead lo-muted">{{ pc.text }}</p>
+        <ul class="lo-liste">
+          {% for f in pc.folgen %}
+          <li><a href="{{ f.url }}" hreflang="de" target="_blank" rel="noopener"><span class="lo-liste__meta">{% if f.nummer %}Folge {{ f.nummer }} · {% endif %}{{ f.datum }}{% if f.minuten %} · {{ f.minuten }} Min.{% endif %}</span><span class="lo-liste__titel">{{ f.titel }}</span></a></li>
+          {% endfor %}
+        </ul>
+        <div class="lo-podcast__abo">
+          <span class="lo-muted">Abonnieren:</span>
+          {% for pl in pc.plattformen %}<a class="lo-pill lo-pill--dunkel" href="{{ pl.url }}" target="_blank" rel="noopener">{{ pl.name }}</a>{% endfor %}
+          {% if pc.feed %}<a class="lo-pill lo-pill--dunkel" href="{{ pc.feed }}" target="_blank" rel="noopener">RSS</a>{% endif %}
+        </div>
+        <p><a class="lo-button lo-button--sekundaer lo-button--klein" href="https://podcasts.cogneon.io/@loa" target="_blank" rel="noopener">Alle Folgen und Plattformen</a></p>
+      </div>
+    </div>
+  </section>
+  {% endif %}
+
+  <section class="lo-section lo-section--soft" id="fediverse">
+    <div class="lo-wrap">
+      <div class="lo-headline">
+        <h2 class="lo-h2 lo-h2--klein">lernOS News aus dem Fediverse</h2>
+        <span class="lo-muted">#lernOS · #loscon27</span>
+      </div>
+      <p class="lo-lead lo-muted">Die lernOS Community ist auch im Fediverse aktiv – teile deine Lernerfahrungen mit dem Hashtag <strong>#lernOS</strong> auf Mastodon.</p>
+      <div class="lo-mastowall">
+        <iframe src="https://cogneon.github.io/mastowall/?hashtags=lernos%2Closcon27&server=https%3A%2F%2Fmastodon.social" title="lernOS News aus dem Fediverse" loading="lazy"></iframe>
+      </div>
+      <p class="lo-actions">
+        <a class="lo-pill lo-pill--dunkel" href="https://mastodon.social/@lernos">@lernos auf Mastodon folgen</a>
+      </p>
+    </div>
+  </section>
+
+  <section class="lo-section lo-section--dunkel" id="vernetzen">
+    <div class="lo-wrap lo-cta">
+      <div>
+        <h2 class="lo-h2">Lass uns vernetzen!</h2>
+        <p class="lo-lead">lernOS lebt von Begegnung, Austausch und gemeinsamen Lernabenteuern.</p>
+      </div>
+      <p class="lo-actions lo-pills">
+        <a class="lo-pill" href="https://community.cogneon.de/c/lernos/73">
+          <img class="lo-pill__icon" src="{{ 'assets/icons/discourse.svg' | url }}" alt="" width="16" height="16">CONNECT Community
+        </a>
+        <a class="lo-pill" href="https://mastodon.social/@lernos">
+          <img class="lo-pill__icon" src="{{ 'assets/icons/mastodon.svg' | url }}" alt="" width="16" height="16">Mastodon
+        </a>
+        <a class="lo-pill" href="https://www.linkedin.com/showcase/lern-os">
+          <img class="lo-pill__icon" src="{{ 'assets/icons/linkedin.svg' | url }}" alt="" width="16" height="16">LinkedIn
+        </a>
+      </p>
+    </div>
+  </section>
+
+</div>
+{% endblock %}

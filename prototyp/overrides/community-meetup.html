@@ -1,0 +1,44 @@
+{#- Landingpage lernOS Meetup /community/lernos-meetup/. -#}
+{% extends "main.html" %}
+{% block tabs %}{% endblock %}
+{% block site_nav %}{% endblock %}
+{% block container %}{% endblock %}
+{% block hero %}
+{% import "partials/termine-daten.html" as daten %}
+{% set termine = daten.termine.kommend_je_kategorie["lernos-meetup"] | d([]) %}
+<div class="lo-page">
+  <section class="lo-section lo-section--soft">
+    <div class="lo-wrap">
+      <nav class="lo-pfad"><a href="{{ 'community/' | url }}">Community</a> <span aria-hidden="true">/</span> <span>lernOS Meetup</span></nav>
+      <p class="lo-marke">Community-Format</p>
+      <h1 class="lo-h1">lernOS Meetup</h1>
+      <p class="lo-lead lo-muted">Das monatliche Community-Format – je nach Thema in Präsenz, online oder hybrid. Ca. 1-2 Stunden, mit wechselnden Themen aus der lernOS Community. Alle sind willkommen!</p>
+      <p class="lo-tags"><span class="lo-marke-inline">Immer 16:00-17:30 Uhr</span><span class="lo-marke-inline">Kostenlos</span><span class="lo-marke-inline">Ohne Anmeldung</span></p>
+      <p class="lo-actions">
+        <a class="lo-button" href="https://community.cogneon.de/c/lernos/community-call/17" target="_blank" rel="noopener">lernOS Meetup auf CONNECT</a>
+        <a class="lo-button lo-button--sekundaer" href="{{ 'events/lernos.ics' | url }}">Kalender abonnieren</a>
+      </p>
+    </div>
+  </section>
+  <section class="lo-section">
+    <div class="lo-wrap">
+      <h2 class="lo-h2 lo-h2--klein">Nächste Meetups</h2>
+      {% if termine %}
+      <div class="lo-termine">
+        {% for t in termine %}
+        <a class="lo-termin" href="{{ t.url | url }}">
+          <span class="lo-termin__datum" aria-hidden="true"><strong>{{ t.tag }}</strong><span>{{ t.monat }}</span></span>
+          <span class="lo-termin__text">
+            <span class="lo-termin__meta">{{ t.zeitraum }}</span>
+            <span class="lo-termin__title">{{ t.titel }}</span>
+            {% if t.ort %}<span class="lo-termin__ort">{{ t.ort }}{% if t.hybrid %} · hybrid{% endif %}</span>{% endif %}
+          </span>
+        </a>
+        {% endfor %}
+      </div>
+      {% else %}<p class="lo-muted">Die nächsten Termine werden bald bekanntgegeben.</p>{% endif %}
+      <p class="lo-actions"><a class="lo-button lo-button--sekundaer lo-button--klein" href="{{ 'events/' | url }}">Alle Termine</a></p>
+    </div>
+  </section>
+</div>
+{% endblock %}

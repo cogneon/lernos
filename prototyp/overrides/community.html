@@ -1,0 +1,62 @@
+{#- Community-Landingpage /community/. -#}
+{% extends "main.html" %}
+{% block tabs %}{% endblock %}
+{% block site_nav %}{% endblock %}
+{% block container %}{% endblock %}
+{% block hero %}
+<div class="lo-page lo-community">
+  <section class="lo-section lo-section--soft lo-community__kopf">
+    <div class="lo-wrap lo-community__grid">
+      <div class="lo-stack">
+        <p class="lo-marke">Community</p>
+        <h1 class="lo-h1">lernOS lebt von Begegnung.</h1>
+        <p class="lo-lead lo-muted">Die lernOS Community ist ein offenes Netzwerk von Menschen, die selbstgesteuertes Lernen, Peer Learning und Wissensmanagement in ihrem Alltag leben – in Unternehmen, Hochschulen, Vereinen und für sich persönlich.</p>
+        <p class="lo-actions">
+          <a class="lo-button" href="https://community.cogneon.de/c/lernos/73" target="_blank" rel="noopener">Auf CONNECT mitmachen</a>
+          <a class="lo-button lo-button--sekundaer" href="https://mastodon.social/@lernos" target="_blank" rel="noopener">Mastodon folgen</a>
+        </p>
+      </div>
+      <div class="lo-community__zahl">
+        <strong>1.000+</strong>
+        <span>Profile auf CONNECT</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="lo-section">
+    <div class="lo-wrap">
+      <p class="lo-marke">So triffst du die Community</p>
+      <h2 class="lo-h2">Zwei Formate, ein Netzwerk.</h2>
+      <div class="lo-cards lo-cards--zwei">
+        <div class="lo-card lo-community__karte">
+          <span class="lo-card__icon">#loscon27</span>
+          <span class="lo-card__title">lernOS Convention</span>
+          <span class="lo-card__text">Das große Jahrestreffen der Community: zwei Tage voller Impulse, Sessions und Austausch – auf der Kaiserburg in Nürnberg, in Satelliten und online.</span>
+          <span class="lo-community__meta">15.-16. Juni 2027 · Kaiserburg Nürnberg & online</span>
+          <span><a class="lo-button lo-button--sekundaer lo-button--klein" href="{{ 'loscon/' | url }}">Zur lernOS Convention</a></span>
+        </div>
+        <div class="lo-card lo-community__karte">
+          <span class="lo-card__icon">Monatlich</span>
+          <span class="lo-card__title">lernOS Meetup</span>
+          <span class="lo-card__text">Das monatliche Community-Format – je nach Thema in Präsenz, online oder hybrid. Offen für alle, die lernOS kennenlernen oder sich austauschen wollen.</span>
+          <span class="lo-community__meta">Immer 16:00-17:30 Uhr · kostenlos</span>
+          <span><a class="lo-button lo-button--sekundaer lo-button--klein" href="{{ 'community/lernos-meetup/' | url }}">Zum lernOS Meetup</a></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="lo-section lo-section--soft">
+    <div class="lo-wrap">
+      <p class="lo-marke">Weitere Kanäle</p>
+      <h2 class="lo-h2 lo-h2--klein">Bleib im Austausch</h2>
+      <p class="lo-actions lo-pills">
+        <a class="lo-pill lo-pill--dunkel" href="https://community.cogneon.de/c/lernos/73" target="_blank" rel="noopener">CONNECT Community</a>
+        <a class="lo-pill lo-pill--dunkel" href="https://mastodon.social/@lernos" target="_blank" rel="noopener">Mastodon</a>
+        <a class="lo-pill lo-pill--dunkel" href="https://www.linkedin.com/showcase/lern-os" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="lo-pill lo-pill--dunkel" href="{{ 'events/' | url }}">Alle Termine</a>
+      </p>
+    </div>
+  </section>
+</div>
+{% endblock %}

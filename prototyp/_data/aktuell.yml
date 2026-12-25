@@ -1,0 +1,17 @@
+blog:
+  - datum: "14.10.2026"
+    titel: "Aufzeichnung des Workshops zu Peer Learning mit lernOS"
+    url: "blog/"
+  - datum: "15.09.2026"
+    titel: "Lern geschehen! Summit 2026"
+    url: "blog/"
+  - datum: "18.05.2026"
+    titel: "lernOS für Organisationen v3"
+    url: "blog/"
+termine:
+  - datum: "15.-16.06.2027"
+    titel: "lernOS Convention 2027"
+    url: "events/"
+  - datum: "monatlich"
+    titel: "lernOS Meetup - Präsenz, online und hybrid"
+    url: "events/"

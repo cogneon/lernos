@@ -1,0 +1,113 @@
+{#- Leitfaden-Katalog: zwei Bereiche, Karten verlinken direkt auf die Leitfäden. -#}
+{% extends "main.html" %}
+{% block tabs %}{% endblock %}
+{% block site_nav %}{% endblock %}
+{% block container %}{% endblock %}
+{% block hero %}
+{% set guides = config.extra.leitfaeden | d([]) %}
+{% set entstehen = config.extra.leitfaeden_entstehen | d([]) %}
+{% set meta = config.extra.leitfaeden_meta | d({}) %}
+{% set bereiche = [
+  {"titel": "lernOS Core", "tag": "Core"},
+  {"titel": "lernOS Toolbox", "tag": "Toolbox"}
+] %}
+<div class="lo-page lo-katalog">
+  <section class="lo-section lo-section--soft">
+    <div class="lo-wrap">
+      <p class="lo-marke">lernOS Leitfäden</p>
+      <h1 class="lo-h1">Finde deinen Lernpfad.</h1>
+      <p class="lo-lead lo-muted">Kostenlose Leitfäden für selbstgesteuertes Lernen - allein, im Tandem oder im Learning Circle. Wähle einen Leitfaden, starte mit einer Kata und lerne in deinem Tempo.</p>
+      <p class="lo-actions"><a class="lo-button lo-button--sekundaer lo-button--klein" href="{{ 'leitfaeden/konformitaet/' | url }}">Konformitätsübersicht</a></p>
+    </div>
+  </section>
+
+  {% for bereich in bereiche %}
+  <section class="lo-section lo-rail">
+    <div class="lo-wrap">
+      <div class="lo-headline">
+        <h2 class="lo-h2 lo-h2--klein">{{ bereich.titel }}</h2>
+      </div>
+      {% if bereich.tag == "Toolbox" %}
+      <div class="lo-sort" data-sort-controls="toolbox">
+        <label class="lo-sort__label" for="lo-sort-key">Sortieren nach</label>
+        <select id="lo-sort-key" class="lo-sort__select">
+          <option value="title">Alphabet A-Z</option>
+          <option value="date">Letzte Änderung</option>
+          <option value="stars">Bewertung</option>
+        </select>
+        <button type="button" class="lo-sort__dir" id="lo-sort-dir" data-dir="asc" aria-label="Sortierrichtung umschalten">Aufsteigend ↑</button>
+        <span class="lo-sort__label">Sprachen</span>
+        <div id="lo-lang-filter" class="lo-langfilter" role="group" aria-label="Sprachen filtern"></div>
+      </div>
+      {% endif %}
+      <div class="lo-raster"{% if bereich.tag == "Toolbox" %} data-sortable="toolbox"{% endif %}>
+        {% for g in guides %}
+          {% if bereich.tag in g.tags %}
+          {% set gm = meta[g.slug] | d({}) %}
+          <div class="lo-guide" data-sort-title="{{ g.titel | e }}" data-sort-date="{{ gm.last_change | d('') }}" data-sort-languages="{{ (gm.languages | d([])) | join(',') }}" data-sort-stars="{{ gm.stars | d(0) }}">
+            <a class="lo-guide__link" href="{{ g.link }}"{% if '://' in g.link %} target="_blank" rel="noopener"{% endif %}>
+              <span class="lo-guide__cover">
+                <img src="{{ g.cover | url }}" alt="" loading="lazy">
+                {% if g.neu %}<span class="lo-badge lo-badge--neu">Neu</span>{% endif %}
+              </span>
+              <span class="lo-guide__body">
+                <span class="lo-guide__title">{{ g.titel }}</span>
+                <span class="lo-guide__desc">{{ g.beschreibung }}</span>
+                <span class="lo-guide__meta">
+                  {% if gm.last_change %}<span class="lo-guide__meta-line">Stand: {{ gm.last_change }}</span>{% endif %}
+                  {% if gm.languages %}<span class="lo-guide__meta-line">Sprachen: {{ gm.languages | join(", ") | upper }}</span>{% endif %}
+                  {% if gm.stars is defined %}<span class="lo-guide__meta-line">Bewertung: ★ {{ gm.stars }}</span>{% endif %}
+                </span>
+              </span>
+            </a>
+            {% if g.maintainer %}
+            <div class="lo-guide__maintainer">
+              <span class="lo-guide__maintainer-label">Maintainer</span>
+              {% for m in g.maintainer %}
+              <a class="lo-maintainer" href="https://github.com/{{ m.github }}" target="_blank" rel="noopener">
+                <img src="https://github.com/{{ m.github }}.png?size=64" alt="" width="18" height="18" loading="lazy">
+                <span>{{ m.name | d("@" ~ m.github) }}</span>
+              </a>
+              {% endfor %}
+            </div>
+            {% endif %}
+          </div>
+          {% endif %}
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+  {% endfor %}
+
+  {% if entstehen %}
+  <section class="lo-section lo-section--soft">
+    <div class="lo-wrap">
+      <div class="lo-headline">
+        <h2 class="lo-h2 lo-h2--klein">Leitfäden im Entstehen</h2>
+        <span class="lo-muted">Diese Leitfäden werden gerade von der Community entwickelt</span>
+      </div>
+      <div class="lo-raster">
+        {% for e in entstehen %}
+        <div class="lo-card lo-entsteht">
+          <span class="lo-card__icon">In Arbeit</span>
+          <span class="lo-card__title">{{ e.titel }}</span>
+          <span class="lo-card__text">{{ e.beschreibung }}</span>
+          <span><a class="lo-button lo-button--sekundaer lo-button--klein" href="{{ e.link }}">{{ e.cta }}</a></span>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+  {% endif %}
+
+  <section class="lo-section lo-section--dunkel">
+    <div class="lo-wrap lo-cta">
+      <div>
+        <h2 class="lo-h2">Du hast eine Idee für einen neuen Leitfaden?</h2>
+        <p class="lo-lead">Werde Teil der lernOS Community und entwickle deinen eigenen Lernpfad.</p>
+      </div>
+      <p class="lo-actions"><a class="lo-button lo-button--hell" href="{{ 'create-guide/' | url }}">Leitfaden erstellen</a></p>
+    </div>
+  </section>
+</div>
+{% endblock %}

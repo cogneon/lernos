@@ -1,0 +1,334 @@
+- titel: lernOS KI Leitfaden
+  slug: lernos-ki
+  maintainer:
+  - github: simondueckert
+    name: Simon Dückert
+  beschreibung: KI-Kompetenz aufbauen, KI sinnvoll einsetzen und die eigene Arbeit mit KI gestalten.
+  cover: assets/covers/ki.svg
+  datum: '2026-10-01'
+  neu: true
+  sprachen: DE, EN
+  formate: HTML, PDF, DOCX, EPUB, MD, Coach
+  status: konform
+  status_text: lernOS-konform v2
+  tags:
+  - KI
+  - Neu
+  - Für Einsteiger:innen
+  - Toolbox
+  link: https://cogneon.github.io/lernos-ai/de/
+- titel: lernOS für Dich
+  slug: lernos-for-you
+  maintainer:
+  - github: simondueckert
+    name: Simon Dückert
+  beschreibung: 'Der Einstieg in lernOS: Lernpfade zu Produktivität, Zielorientierung und Working Out Loud.'
+  cover: assets/covers/for-you.svg
+  datum: '2024-06-01'
+  neu: false
+  sprachen: DE, EN
+  formate: HTML, PDF, DOCX, EPUB, MD, Coach
+  status: teilweise
+  status_text: teilweise konform
+  tags:
+  - Core
+  - Für Einsteiger:innen
+  link: https://cogneon.github.io/lernos-for-you/de/
+- titel: lernOS für Organisationen
+  slug: lernos-for-organizations
+  maintainer:
+  - github: simondueckert
+    name: Simon Dückert
+  beschreibung: Wege zur Lernenden Organisation - gemeinsam lernen, Wissen teilen, Veränderung gestalten.
+  cover: assets/covers/org.svg
+  datum: '2026-08-01'
+  neu: false
+  sprachen: DE
+  formate: HTML, PDF, DOCX, EPUB, MD
+  status: teilweise
+  status_text: teilweise konform
+  tags:
+  - Organisation
+  - Core
+  link: https://cogneon.github.io/lernos-for-organizations/de/
+- titel: lernOS Expert Debriefing
+  slug: lernos-expert-debriefing
+  beschreibung: Wissen von ausscheidenden Mitarbeitenden sichern und nachhaltig im Unternehmen verankern.
+  cover: assets/covers/debriefing.svg
+  datum: '2026-10-06'
+  neu: true
+  sprachen: DE
+  formate: HTML, PDF, DOCX, EPUB, MD
+  status: konform
+  status_text: lernOS-konform v2
+  tags:
+  - Wissen
+  - Neu
+  - Toolbox
+  link: https://cogneon.github.io/lernos-expert-debriefing/de/
+  maintainer:
+  - github: simondueckert
+    name: Simon Dückert
+- titel: lernOS Podcasting
+  slug: lernos-podcasting
+  beschreibung: 'Podcasts selbst produzieren: von der Idee über Aufnahme und Schnitt bis zur Veröffentlichung.'
+  cover: assets/covers/podcasting.svg
+  datum: '2024-12-28'
+  neu: false
+  sprachen: DE
+  formate: HTML, PDF, DOCX, EPUB, MD
+  status: offen
+  status_text: wenige Kriterien offen
+  tags:
+  - Toolbox
+  link: https://cogneon.github.io/lernos-podcasting/de/
+  maintainer:
+  - github: simondueckert
+    name: Simon Dückert
+- titel: lernOS Nachhaltigkeit
+  slug: lernos-sustainability
+  beschreibung: Nachhaltigkeit im eigenen Umfeld gestalten und im Learning Circle gemeinsam ins Handeln kommen.
+  cover: assets/covers/sustainability.svg
+  datum: '2026-10-19'
+  neu: true
+  sprachen: DE
+  formate: HTML, PDF, DOCX, EPUB, MD
+  status: offen
+  status_text: wenige Kriterien offen
+  tags:
+  - Toolbox
+  - Neu
+  link: https://cogneon.github.io/lernos-sustainability/de/
+  maintainer:
+  - github: antjeholst
+    name: Antje Holst
+- titel: lernOS Barcamp
+  slug: lernos-barcamp
+  beschreibung: Ein Barcamp planen und durchführen - offen, partizipativ und mit viel Raum für Austausch.
+  cover: assets/covers/barcamp.svg
+  datum: '2024-10-01'
+  neu: false
+  sprachen: DE
+  formate: HTML, PDF, DOCX, EPUB, MD
+  status: teilweise
+  status_text: teilweise konform
+  tags:
+  - Toolbox
+  link: https://cogneon.github.io/lernos-barcamp/de/
+  maintainer:
+  - github: simondueckert
+    name: Simon Dückert
+- titel: lernOS Sketchnoting
+  slug: lernos-sketchnoting
+  beschreibung: Visuelles Denken und Sketchnotes für bessere Kommunikation und merkbares Lernen.
+  cover: assets/covers/sketchnoting.svg
+  datum: '2024-05-01'
+  neu: false
+  sprachen: DE
+  formate: HTML, PDF, DOCX, EPUB, MD
+  status: teilweise
+  status_text: teilweise konform
+  tags:
+  - Toolbox
+  link: https://cogneon.github.io/lernos-sketchnoting/de/
+  maintainer:
+  - github: karldamke
+    name: Karl Damke
+- titel: lernOS Achtsamkeit
+  slug: lernos-achtsamkeit
+  beschreibung: Achtsamkeit im Alltag üben und mit kleinen Übungen Gelassenheit und Fokus stärken.
+  cover: assets/covers/achtsamkeit.svg
+  datum: '2024-06-01'
+  neu: false
+  sprachen: DE
+  formate: HTML, PDF, DOCX, EPUB, MD
+  status: teilweise
+  status_text: teilweise konform
+  tags:
+  - Toolbox
+  link: https://cogneon.github.io/lernos-achtsamkeit/de/
+  maintainer:
+  - github: hardylaur
+    name: Harald Lauritsch
+- titel: lernOS Change Management
+  slug: lernos-change-management
+  beschreibung: Veränderungen in Organisationen verstehen und aktiv gestalten – mit Methoden und Austausch.
+  cover: assets/covers/change.svg
+  datum: '2024-06-01'
+  neu: false
+  sprachen: DE
+  formate: HTML, PDF, DOCX, EPUB, MD
+  status: teilweise
+  status_text: teilweise konform
+  tags:
+  - Toolbox
+  link: https://cogneon.github.io/lernos-change-management/de/
+  maintainer:
+  - github: ThomasJenewein
+    name: Thomas Jenewein
+  - github: seyde-ui
+    name: Seyde Sosnovski
+- titel: lernOS Community Management
+  slug: lernos-community-management
+  beschreibung: Communities aufbauen, pflegen und lebendig halten – von der ersten Idee bis zum nachhaltigen Betrieb.
+  cover: assets/covers/cmgmt.svg
+  datum: '2024-06-01'
+  neu: false
+  sprachen: DE
+  formate: HTML, PDF, DOCX, EPUB, MD
+  status: teilweise
+  status_text: teilweise konform
+  tags:
+  - Toolbox
+  link: https://cogneon.github.io/lernos-cmgmt/de/
+  maintainer:
+  - github: achim-brueck
+    name: Achim Brueck
+  - github: hardylaur
+    name: Harald Lauritsch
+- titel: lernOS Content Curation
+  slug: lernos-content-curation
+  beschreibung: Wissen finden, auswählen, aufbereiten und teilen – kuratiert statt überflutet.
+  cover: assets/covers/curation.svg
+  datum: '2024-06-01'
+  neu: false
+  sprachen: DE
+  formate: HTML, PDF, DOCX, EPUB, MD
+  status: teilweise
+  status_text: teilweise konform
+  tags:
+  - Toolbox
+  link: https://cogneon.github.io/lernos-content-curation/de/
+  maintainer:
+  - github: maki-amw
+    name: Marcel Kirchner
+  - github: stefandiepolder
+    name: Stefan Diepolder
+- titel: lernOS Digitale Zusammenarbeit
+  slug: lernos-digitale-zusammenarbeit
+  beschreibung: Tools und Praktiken für produktive, menschliche Zusammenarbeit in digitalen Teams.
+  cover: assets/covers/digital.svg
+  datum: '2024-06-01'
+  neu: false
+  sprachen: DE
+  formate: HTML, PDF, DOCX, EPUB, MD
+  status: teilweise
+  status_text: teilweise konform
+  tags:
+  - Toolbox
+  link: https://cogneon.github.io/lernos-digitale-zusammenarbeit/de/
+  maintainer:
+  - github: Magnus-Rode
+    name: Magnus Rode
+- titel: lernOS Digitales Ökosystem
+  slug: lernos-digitales-oekosystem
+  beschreibung: Das eigene digitale Arbeits- und Lernumfeld bewusst gestalten und miteinander verbinden.
+  cover: assets/covers/oekosystem.svg
+  datum: '2024-06-01'
+  neu: false
+  sprachen: DE
+  formate: HTML, PDF, DOCX, EPUB, MD
+  status: teilweise
+  status_text: teilweise konform
+  tags:
+  - Toolbox
+  link: https://cogneon.github.io/lernos-digitales-oekosystem/de/
+  maintainer:
+  - github: ChristianWKaiser
+    name: Christian Kaiser
+- titel: lernOS Diversity & Inclusion
+  slug: lernos-diversity
+  beschreibung: Vielfalt wertschätzen und inklusive Lern- und Arbeitsräume schaffen.
+  cover: assets/covers/diversity.svg
+  datum: '2024-06-01'
+  neu: false
+  sprachen: DE
+  formate: HTML, PDF, DOCX, EPUB, MD
+  status: teilweise
+  status_text: teilweise konform
+  tags:
+  - Toolbox
+  link: https://cogneon.github.io/lernos-diversity/de/
+  maintainer:
+  - github: ventojna
+    name: Jonas
+- titel: lernOS ePortfolio
+  slug: lernos-eportfolio
+  beschreibung: Lernerfahrungen dokumentieren, reflektieren und mit einem ePortfolio sichtbar machen.
+  cover: assets/covers/eportfolio.svg
+  datum: '2024-06-01'
+  neu: false
+  sprachen: DE
+  formate: HTML, PDF, DOCX, EPUB, MD
+  status: teilweise
+  status_text: teilweise konform
+  tags:
+  - Toolbox
+  link: https://cogneon.github.io/lernos-eportfolio/de/
+  maintainer:
+  - github: maki-amw
+    name: Marcel Kirchner
+- titel: lernOS Leadership
+  slug: lernos-leadership
+  beschreibung: 'Führung in einer lernenden Organisation: Haltung, Werkzeuge und Peer-Austausch.'
+  cover: assets/covers/leadership.svg
+  datum: '2024-06-01'
+  neu: false
+  sprachen: DE
+  formate: HTML, PDF, DOCX, EPUB, MD
+  status: teilweise
+  status_text: teilweise konform
+  tags:
+  - Toolbox
+  link: https://cogneon.github.io/lernos-leadership/de/
+  maintainer:
+  - github: felixharling
+    name: Felix Harling
+- titel: lernOS Probleme strukturiert lösen
+  slug: lernos-problem-solving
+  beschreibung: Probleme systematisch analysieren, Lösungswege entwickeln und gemeinsam umsetzen.
+  cover: assets/covers/problem-solving.svg
+  datum: '2024-06-01'
+  neu: false
+  sprachen: DE
+  formate: HTML, PDF, DOCX, EPUB, MD
+  status: teilweise
+  status_text: teilweise konform
+  tags:
+  - Toolbox
+  link: https://cogneon.github.io/lernos-problem-solving/de/
+  maintainer:
+  - github: bertvaneub
+    name: Jan Bretschneider
+- titel: lernOS Prozessmodellierung
+  slug: lernos-prozessmodellierung
+  beschreibung: Prozesse sichtbar machen, verstehen und gemeinsam verbessern.
+  cover: assets/covers/prozess.svg
+  datum: '2024-06-01'
+  neu: false
+  sprachen: DE
+  formate: HTML, PDF, DOCX, EPUB, MD
+  status: teilweise
+  status_text: teilweise konform
+  tags:
+  - Toolbox
+  link: https://cogneon.github.io/lernos-prozessmodellierung/de/
+  maintainer:
+  - github: ednaxelaesor
+    name: Alexander Rose
+- titel: lernOS Zettelkasten
+  slug: lernos-zettelkasten
+  beschreibung: Mit der Zettelkasten-Methode Wissen vernetzen und dauerhaft nutzbar machen.
+  cover: assets/covers/zettelkasten.svg
+  datum: '2024-06-01'
+  neu: false
+  sprachen: DE
+  formate: HTML, PDF, DOCX, EPUB, MD
+  status: teilweise
+  status_text: teilweise konform
+  tags:
+  - Toolbox
+  link: https://cogneon.github.io/lernos-zettelkasten/de/
+  maintainer:
+  - github: saertna
+    name: Andreas Trebing

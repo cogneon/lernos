@@ -1,0 +1,25 @@
+{#- Fehlerseite (404) mit Text und Erdmännchen-Grafik. -#}
+{% extends "main.html" %}
+{% block site_nav %}{% endblock %}
+{% block container %}{% endblock %}
+{% block hero %}
+<div class="lo-page lo-fehler">
+  <section class="lo-section lo-section--soft lo-fehler__inner">
+    <div class="lo-wrap lo-zwei lo-fehler__grid">
+      <div class="lo-stack">
+        <p class="lo-marke">Fehler 404</p>
+        <h1 class="lo-h1">Hoppla.<br>Hier fehlt eine Verbindung.</h1>
+        <p class="lo-lead lo-muted">Diese Seite gibt es nicht (mehr). Vielleicht ist sie umgezogen, oder in der Adresse steckt ein Tippfehler.</p>
+        <p class="lo-actions">
+          <label class="lo-button" for="__search" tabindex="0" role="button">Website durchsuchen</label>
+          <a class="lo-button lo-button--sekundaer" href="{{ nav.homepage.url | url }}">Zur Startseite</a>
+        </p>
+        <p class="lo-muted lo-fehler__links">Oder direkt weiter zu <a href="{{ 'blog/' | url }}">Blog</a>, <a href="{{ 'events/' | url }}">Termine</a>, <a href="{{ 'leitfaeden/' | url }}">Leitfäden</a> und <a href="{{ 'community/' | url }}">Community</a>. Fehlt dir etwas, schreib uns über <a href="https://community.cogneon.de/c/lernos/73" target="_blank" rel="noopener">CONNECT</a>.</p>
+      </div>
+      <figure class="lo-fehler__bild">
+        <img src="{{ 'assets/images/meerkat-404.png' | url }}" alt="Ein Erdmännchen schaut neugierig in die Runde" loading="eager">
+      </figure>
+    </div>
+  </section>
+</div>
+{% endblock %}

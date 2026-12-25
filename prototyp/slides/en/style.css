@@ -1,0 +1,22 @@
+:root { --slidev-theme-primary: #ff6600; }
+.slidev-layout { background: #191919; color: #e8e8e8; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 2rem 3rem; }
+.slidev-layout h1, .slidev-layout h2, .slidev-layout h3 { color: #ffffff; font-weight: 700; text-align: center; width: 100%; margin-bottom: 1rem; }
+.slidev-layout a { color: #ff8533; }
+.slidev-layout strong { color: #ffffff; }
+.slidev-layout small { color: #bbbbbb; font-size: .9em; }
+.slidev-layout p { text-align: center; }
+.slidev-layout ul, .slidev-layout ol { text-align: left; align-self: flex-start; margin-left: 12%; max-width: 78%; line-height: 1.5; }
+.slidev-layout table { border-collapse: collapse; margin: .5rem auto 0; }
+.slidev-layout td { padding: .35rem 1rem; vertical-align: middle; text-align: center; }
+.slidev-layout td img { max-height: 30vh; max-width: 16rem; margin: 0 auto; }
+.slidev-layout img { max-width: 82%; max-height: 42vh; width: auto !important; height: auto !important; object-fit: contain; display: block; margin: .7rem auto 0; }
+.slidev-layout img[alt="lernOS"] { width: 490px !important; max-width: none !important; max-height: none !important; }
+.slidev-layout img[src*="lernos_in_a_nutshell"], .slidev-layout img[src*="lernOS-Workplace"] { max-height: 38vh; max-width: 70%; }
+.slidev-layout blockquote { font-size: 1.35rem; line-height: 1.55; font-style: italic; text-align: left; max-width: 85%; margin: 1rem auto; padding: .7rem 1.3rem; border-left: 4px solid #ff6600; background: rgba(255,255,255,.05); }
+.slidev-layout blockquote p { text-align: left; margin: 0; }
+.slidev-layout blockquote small { font-size: 1em; color: inherit; }
+.slidev-layout li, .slidev-layout li p, .slidev-layout ul p, .slidev-layout ol p { text-align: left !important; }
+.slidev-layout ul, .slidev-layout ol { align-self: flex-start; margin-left: 8%; max-width: 84%; padding-left: 1.2em; }
+.slidev-layout:has(.lo-keep-calm) { background: #ff6600 !important; }
+.slidev-layout .lo-keep-calm { width: 100%; }
+.slidev-layout .lo-keep-calm h1 { color: #ffffff !important; font-size: clamp(2.8rem, 6vw, 5.5rem); line-height: 1.1; margin: 0; }
