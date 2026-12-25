@@ -25,7 +25,7 @@ Die Katalogdaten MUST aus `_data/leitfaeden.yml` stammen. Jeder Eintrag enthält
 - **THEN** öffnet der Link ein neues Browserfenster bzw. einen neuen Tab.
 
 ### Requirement: Metadaten auf Katalogkarten
-Die Katalogkarten MUST als Metadaten das Datum der letzten Änderung im Format `dd.mm.yyyy`, die im Repository verfügbaren Sprachen (`de`, `en`) und die Anzahl der GitHub-Sterne anzeigen. Einzelne Ausgabeformate (HTML, PDF, DOCX, EPUB, MD) und der Konformitätsstatus dürfen auf den Karten nicht erscheinen.
+Die Katalogkarten MUST als Metadaten das Datum der letzten Änderung im Format `dd.mm.yyyy`, die im Repository verfügbaren Sprachen (`de`, `en`) und die Anzahl der GitHub-Sterne anzeigen, jeweils in einer eigenen Zeile mit den Labels "Stand: ...", "Sprachen: ..." und "Bewertung: ...". Einzelne Ausgabeformate (HTML, PDF, DOCX, EPUB, MD) und der Konformitätsstatus dürfen auf den Karten nicht erscheinen.
 
 #### Scenario: Karte anzeigen
 - **WHEN** eine Leitfaden-Karte im Katalog gerendert wird

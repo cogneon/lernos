@@ -42,9 +42,9 @@
                 <span class="lo-guide__desc">{{ g.beschreibung }}</span>
                 {% set gm = meta[g.slug] | d({}) %}
                 <span class="lo-guide__meta">
-                  {% if gm.last_change %}Stand {{ gm.last_change }}{% endif %}
-                  {% if gm.languages %} · {{ gm.languages | join(", ") | upper }}{% endif %}
-                  {% if gm.stars is defined %} · GitHub ★ {{ gm.stars }}{% endif %}
+                  {% if gm.last_change %}<span class="lo-guide__meta-line">Stand: {{ gm.last_change }}</span>{% endif %}
+                  {% if gm.languages %}<span class="lo-guide__meta-line">Sprachen: {{ gm.languages | join(", ") | upper }}</span>{% endif %}
+                  {% if gm.stars is defined %}<span class="lo-guide__meta-line">Bewertung: ★ {{ gm.stars }}</span>{% endif %}
                 </span>
               </span>
             </a>

@@ -66,6 +66,9 @@
   - Neu
   - Toolbox
   link: https://cogneon.github.io/lernos-expert-debriefing/de/
+  maintainer:
+  - github: simondueckert
+    name: Simon Dückert
 - titel: lernOS Podcasting
   slug: lernos-podcasting
   beschreibung: 'Podcasts selbst produzieren: von der Idee über Aufnahme und Schnitt bis zur Veröffentlichung.'
@@ -79,6 +82,9 @@
   tags:
   - Toolbox
   link: https://cogneon.github.io/lernos-podcasting/de/
+  maintainer:
+  - github: simondueckert
+    name: Simon Dückert
 - titel: lernOS Nachhaltigkeit
   slug: lernos-sustainability
   beschreibung: Nachhaltigkeit im eigenen Umfeld gestalten und im Learning Circle gemeinsam ins Handeln kommen.
@@ -106,6 +112,9 @@
   tags:
   - Toolbox
   link: https://cogneon.github.io/lernos-barcamp/de/
+  maintainer:
+  - github: simondueckert
+    name: Simon Dückert
 - titel: lernOS Sketchnoting
   slug: lernos-sketchnoting
   beschreibung: Visuelles Denken und Sketchnotes für bessere Kommunikation und merkbares Lernen.
